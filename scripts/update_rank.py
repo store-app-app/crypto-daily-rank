@@ -200,10 +200,118 @@ def render_table(ranked, seed_mode, lang, desc_map):
     return "\n".join(lines)
 
 
+def svg_escape(t):
+    return html.escape(str(t or ""), quote=True)
+
+
+def render_banner(ranked, today):
+    """Full-width banner: dark gradient, gold accents, date + today's #1."""
+    d = today.isoformat()
+    top1 = ranked[0]["full_name"] if ranked else "—"
+    dots = "".join(
+        f'<circle cx="{880 + (i % 5) * 64}" cy="{52 + (i // 5) * 52}" r="3" '
+        f'fill="#e8b33d" opacity="{0.18 + (i % 4) * 0.14:.2f}"/>'
+        for i in range(15))
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0a0f1a"/><stop offset="0.62" stop-color="#10131c"/>
+<stop offset="1" stop-color="#1d1608"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#b8860b"/><stop offset="0.5" stop-color="#f2c94c"/>
+<stop offset="1" stop-color="#b8860b"/></linearGradient>
+</defs>
+<rect width="1200" height="260" fill="url(#bg)"/>
+<rect width="1200" height="4" fill="url(#gold)"/>
+{dots}
+<text x="64" y="66" font-family="sans-serif" font-size="23" letter-spacing="7" fill="#e8b33d">CRYPTO &amp; WEB3 DAILY RANK</text>
+<text x="64" y="140" font-family="sans-serif" font-size="58" font-weight="bold" fill="#ffffff">币圈 &amp; Web3 每日飙升榜</text>
+<text x="64" y="188" font-family="sans-serif" font-size="24" fill="#c9d1d9">Crypto &amp; Web3 Daily Rank · Top 50 · 每天 08:00 更新</text>
+<text x="64" y="228" font-family="sans-serif" font-size="22" fill="#94a3b8">{d} · 今日第 1 名：{svg_escape(top1)}</text>
+</svg>
+"""
+
+
+def render_share_card(ranked, today, seed_mode):
+    """Today's Top 5 share card; seed edition shows total stars, labelled."""
+    d = today.isoformat()
+    medal = ["#f2c94c", "#c0c8d4", "#d08a4e", "#e8b33d", "#e8b33d"]
+    rows = ""
+    for i, c in enumerate(ranked[:5]):
+        y = 216 + i * 76
+        if seed_mode or c.get("growth") is None:
+            val = f"★ {c['stars']:,}"
+            fill = "#e8b33d"
+        else:
+            val = growth_str(c, seed_mode)
+            fill = "#3fb950"
+        rows += (
+            f'<circle cx="82" cy="{y - 11}" r="24" fill="none" '
+            f'stroke="{medal[i]}" stroke-width="2"/>'
+            f'<text x="82" y="{y}" text-anchor="middle" font-family="sans-serif" '
+            f'font-size="30" font-weight="bold" fill="{medal[i]}">{i + 1}</text>'
+            f'<text x="132" y="{y}" font-family="sans-serif" font-size="33" '
+            f'fill="#ffffff">{svg_escape(c["full_name"][:36])}</text>'
+            f'<text x="1136" y="{y}" text-anchor="end" font-family="sans-serif" '
+            f'font-size="31" font-weight="bold" fill="{fill}">{val}</text>')
+    note = "首期按总 Star 排序" if seed_mode else "按 24 小时 Star 涨幅排序"
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0a0f1a"/><stop offset="1" stop-color="#1d1608"/>
+</linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<rect width="1200" height="4" fill="#e8b33d"/>
+<text x="64" y="88" font-family="sans-serif" font-size="50" font-weight="bold" fill="#ffffff">币圈 &amp; Web3 每日飙升榜</text>
+<text x="64" y="138" font-family="sans-serif" font-size="27" fill="#94a3b8">{d} · 今日 Top 5 · {note}</text>
+{rows}
+<text x="64" y="596" font-family="sans-serif" font-size="23" fill="#94a3b8">完整 Top 50 见 store-app-app.github.io/crypto-daily-rank · 每天 08:00 更新</text>
+</svg>
+"""
+
+
+CATEGORIES = [("DeFi", "DeFi", "💱"), ("钱包", "Wallet", "👛"),
+              ("交易工具", "Trading Tools", "📊"),
+              ("公链生态", "Chain Ecosystems", "⛓️")]
+
+
+def render_category_glance(ranked, seed_mode, lang):
+    """Top 3 per category, taken from today's Top 50 in rank order."""
+    blocks = []
+    for zh, en, icon in CATEGORIES:
+        top = [c for c in ranked if c["cat_zh"] == zh][:3]
+        title = zh if lang == "zh" else en
+        if not top:
+            empty = "今日暂无上榜项目" if lang == "zh" else "No entries today"
+            blocks.append(f"### {icon} {title}\n\n- {empty}")
+            continue
+        lines = [f"### {icon} {title}", ""]
+        for c in top:
+            g = growth_str(c, seed_mode)
+            lines.append(f"- [{c['full_name']}]({c['html_url']}) · "
+                         f"{g} · ★ {c['stars']:,}")
+        blocks.append("\n".join(lines))
+    return "\n\n".join(blocks)
+
+
+def render_archive_links(archive_list, lang):
+    """Most recent 7 editions, newest first; dates are ISO strings."""
+    dates = sorted(set(archive_list), reverse=True)[:7]
+    if not dates:
+        return "- —"
+    lines = []
+    for ds in dates:
+        y, m, _ = ds.split("-")
+        label = f"{ds} · 日榜" if lang == "zh" else f"{ds} · Daily"
+        lines.append(f"- [{label}](archive/{y}/{m}/{ds}.md)")
+    return "\n".join(lines)
+
+
 def render_readme(ranked, today, seed_mode, growth_days, lang, desc_map,
-                  untranslated):
+                  untranslated, archive_list=()):
     d = today.isoformat()
     table = render_table(ranked, seed_mode, lang, desc_map)
+    glance = render_category_glance(ranked, seed_mode, lang)
+    archive_links = render_archive_links(archive_list, lang)
     if lang == "zh":
         note = ("首期按总 Star 排序，明日起为 24 小时涨幅。"
                 if seed_mode else
@@ -213,17 +321,40 @@ def render_readme(ranked, today, seed_mode, growth_days, lang, desc_map,
                 if untranslated else "")
         return f"""<div align="center">
 
-# 币圈 & Web3 每日飙升榜
+<img src="assets/banner.svg" alt="币圈 & Web3 每日飙升榜横幅" width="100%">
 
-**GitHub 上涨得最快的加密货币与 Web3 开源项目，每天 08:00 更新 Top 50**
+# 币圈 & Web3 每日飙升榜 · Crypto & Web3 Daily Rank
 
-![Daily](https://img.shields.io/badge/更新-每天%2008%3A00-d4af37)
-![Top50](https://img.shields.io/badge/榜单-Top%2050-0d1117)
-![Web3](https://img.shields.io/badge/领域-币圈%20%26%20Web3-1f6feb)
+**GitHub 上涨得最快的加密货币与 Web3 开源项目，每天北京时间 08:00 更新 Top 50**
 
-[🌐 English](README.en.md) | 简体中文 · [📊 在线榜单]({SITE_URL}) · [🗂 历史归档]({SITE_URL}archive.html)
+[![Daily Update](https://github.com/store-app-app/crypto-daily-rank/actions/workflows/daily.yml/badge.svg)](https://github.com/store-app-app/crypto-daily-rank/actions/workflows/daily.yml)
+[![Site](https://img.shields.io/badge/Site-GitHub%20Pages-14100a?style=flat-square)]({SITE_URL})
+[![Stars](https://img.shields.io/github/stars/store-app-app/crypto-daily-rank?style=flat-square&color=e8b33d)](https://github.com/store-app-app/crypto-daily-rank/stargazers)
+[![License](https://img.shields.io/github/license/store-app-app/crypto-daily-rank?style=flat-square)](LICENSE)
+
+<sub><b>简体中文</b> · [English](README.en.md)</sub>
+
+[🌐 在线榜单]({SITE_URL}) · [🗂 历史归档]({SITE_URL}archive.html) · [📡 RSS 订阅]({SITE_URL}feed.xml) · [📘 新手指南]({GUIDE_URL})
 
 </div>
+
+---
+
+追踪 DeFi、钱包、交易工具与公链生态的开源项目热度：候选池数百个项目每日保存 Star 快照，按 24 小时涨幅排出 Top 50，口径公开、归档可查。
+
+<div align="center">
+
+<img src="assets/share-card.svg" alt="今日币圈 & Web3 飙升榜 Top 5 分享卡" width="720">
+
+<sub>今日 Top 5 · 完整 Top 50 见[在线站点]({SITE_URL})</sub>
+
+</div>
+
+**📍 快速入口：** [📈 今日 Top 50](#-今日-top-50) · [🧭 分类速览](#-分类速览) · [📚 历史归档](#-历史归档) · [🏅 上榜徽章](#-上榜徽章) · [📮 投稿推荐](#-投稿推荐) · [📘 新手指南](#-新手指南) · [🔍 数据口径与方法](#-数据口径与方法)
+
+---
+
+## 📈 今日 Top 50
 
 > 更新日期：{d}（北京时间）｜ {note}
 
@@ -231,7 +362,47 @@ def render_readme(ranked, today, seed_mode, growth_days, lang, desc_map,
 {untr}
 ---
 
+## 🧭 分类速览
+
+各分类取今日 Top 50 中排名最高的 3 个项目：
+
+{glance}
+
+---
+
+## 📚 历史归档
+
+{archive_links}
+
+- [全部归档（站点）]({SITE_URL}archive.html)
+
+---
+
+## 🏅 上榜徽章
+
+项目上榜后，欢迎把徽章贴到你的 README，链接回本榜单：
+
+[![Crypto & Web3 Daily Rank 上榜项目](https://img.shields.io/badge/Crypto%20%26%20Web3%20Daily%20Rank-Top%2050-e8b33d?style=flat-square)]({REPO_URL})
+
+```markdown
+[![Crypto & Web3 Daily Rank 上榜项目](https://img.shields.io/badge/Crypto%20%26%20Web3%20Daily%20Rank-Top%2050-e8b33d?style=flat-square)]({REPO_URL})
+```
+
+---
+
+## 📮 投稿推荐
+
+发现值得跟踪的币圈 / Web3 开源项目？[提交 Issue 推荐]({REPO_URL}/issues/new)，注明仓库链接即可。收录标准：与币圈 / Web3 相关、Star > 100、近 90 天有更新；符合标准的项目会进入候选池，每日跟踪涨幅。
+
+---
+
+## 📘 新手指南
+
 新手先看[加密货币入门指南]({GUIDE_URL})，从注册、KYC 到第一笔交易一页走完。
+
+---
+
+## 🔍 数据口径与方法
 
 <details>
 <summary>榜单口径说明</summary>
@@ -246,6 +417,23 @@ def render_readme(ranked, today, seed_mode, growth_days, lang, desc_map,
 - 本榜只反映 GitHub Star 变化，不构成任何投资建议。
 
 </details>
+
+---
+
+## 📄 License
+
+[MIT](LICENSE)
+
+---
+
+<div align="center">
+
+每天北京时间 08:00 更新 · 觉得有用请点个 ⭐ Star 支持<br>
+新手先看[加密货币入门指南]({GUIDE_URL})，从注册、KYC 到第一笔交易一页走完。
+
+**[🌐 在线榜单]({SITE_URL}) · [📚 历史归档]({SITE_URL}archive.html) · [📡 RSS 订阅]({SITE_URL}feed.xml) · [🌐 English](README.en.md)**
+
+</div>
 """
     note = ("First edition ranked by total stars; from tomorrow, ranked by "
             "24-hour star growth." if seed_mode else
@@ -253,17 +441,40 @@ def render_readme(ranked, today, seed_mode, growth_days, lang, desc_map,
             "projects new to the pool show — and rank after growers.")
     return f"""<div align="center">
 
-# Crypto & Web3 Daily Rising Rank
+<img src="assets/banner.svg" alt="Crypto & Web3 Daily Rank banner" width="100%">
+
+# Crypto & Web3 Daily Rank · 币圈 & Web3 每日飙升榜
 
 **The fastest-rising crypto and Web3 open-source projects on GitHub — Top 50, updated daily at 08:00 (UTC+8)**
 
-![Daily](https://img.shields.io/badge/updated-daily%2008%3A00%20UTC%2B8-d4af37)
-![Top50](https://img.shields.io/badge/rank-Top%2050-0d1117)
-![Web3](https://img.shields.io/badge/field-Crypto%20%26%20Web3-1f6feb)
+[![Daily Update](https://github.com/store-app-app/crypto-daily-rank/actions/workflows/daily.yml/badge.svg)](https://github.com/store-app-app/crypto-daily-rank/actions/workflows/daily.yml)
+[![Site](https://img.shields.io/badge/Site-GitHub%20Pages-14100a?style=flat-square)]({SITE_URL})
+[![Stars](https://img.shields.io/github/stars/store-app-app/crypto-daily-rank?style=flat-square&color=e8b33d)](https://github.com/store-app-app/crypto-daily-rank/stargazers)
+[![License](https://img.shields.io/github/license/store-app-app/crypto-daily-rank?style=flat-square)](LICENSE)
 
-English | [🌐 简体中文](README.md) · [📊 Live rank]({SITE_URL}) · [🗂 Archive]({SITE_URL}archive.html)
+<sub>[简体中文](README.md) · <b>English</b></sub>
+
+[🌐 Live Rank]({SITE_URL}) · [🗂 Archive]({SITE_URL}archive.html) · [📡 RSS Feed]({SITE_URL}feed.xml) · [📘 Beginners Guide]({GUIDE_URL})
 
 </div>
+
+---
+
+Tracking open-source momentum across DeFi, wallets, trading tools, and chain ecosystems: daily star snapshots of a several-hundred-project pool, ranked into a Top 50 by 24-hour growth, with a transparent methodology and a full archive.
+
+<div align="center">
+
+<img src="assets/share-card.svg" alt="Today's Crypto & Web3 Top 5 share card" width="720">
+
+<sub>Today's Top 5 · Full Top 50 on the [live site]({SITE_URL})</sub>
+
+</div>
+
+**📍 Quick links:** [📈 Today's Top 50](#-todays-top-50) · [🧭 Category Glance](#-category-glance) · [📚 Archive](#-archive) · [🏅 Listed Badge](#-listed-badge) · [📮 Recommend a Project](#-recommend-a-project) · [📘 Beginners Guide](#-beginners-guide) · [🔍 Methodology](#-methodology)
+
+---
+
+## 📈 Today's Top 50
 
 > Date: {d} (Asia/Shanghai) | {note}
 
@@ -271,10 +482,50 @@ English | [🌐 简体中文](README.md) · [📊 Live rank]({SITE_URL}) · [�
 
 ---
 
+## 🧭 Category Glance
+
+The three highest-ranked projects per category in today's Top 50:
+
+{glance}
+
+---
+
+## 📚 Archive
+
+{archive_links}
+
+- [Full archive (site)]({SITE_URL}archive.html)
+
+---
+
+## 🏅 Listed Badge
+
+Listed here? Add the badge to your README and link back to the rank:
+
+[![Crypto & Web3 Daily Rank Top 50](https://img.shields.io/badge/Crypto%20%26%20Web3%20Daily%20Rank-Top%2050-e8b33d?style=flat-square)]({REPO_URL})
+
+```markdown
+[![Crypto & Web3 Daily Rank Top 50](https://img.shields.io/badge/Crypto%20%26%20Web3%20Daily%20Rank-Top%2050-e8b33d?style=flat-square)]({REPO_URL})
+```
+
+---
+
+## 📮 Recommend a Project
+
+Know a crypto / Web3 open-source project worth tracking? [Open an issue]({REPO_URL}/issues/new) with the repository link. Inclusion criteria: crypto / Web3 related, more than 100 stars, and pushed within the last 90 days. Qualifying projects join the candidate pool and are tracked daily.
+
+---
+
+## 📘 Beginners Guide
+
 New to crypto? Start with the [Crypto Beginners Guide]({GUIDE_URL}) — sign-up, KYC, and your first trade on one page.
 
+---
+
+## 🔍 Methodology
+
 <details>
-<summary>Methodology</summary>
+<summary>Methodology details</summary>
 
 - Pool: GitHub Search across ten topics (web3, crypto, defi, blockchain,
   solana, ethereum, bitcoin, cryptocurrency, trading-bot, wallet),
@@ -288,6 +539,23 @@ New to crypto? Start with the [Crypto Beginners Guide]({GUIDE_URL}) — sign-up,
 - This rank reflects GitHub star movement only. Not investment advice.
 
 </details>
+
+---
+
+## 📄 License
+
+[MIT](LICENSE)
+
+---
+
+<div align="center">
+
+Updated daily at 08:00 (UTC+8) · Leave a ⭐ Star if you find it useful<br>
+New to crypto? Start with the [Crypto Beginners Guide]({GUIDE_URL}) — sign-up, KYC, and your first trade on one page.
+
+**[🌐 Live Rank]({SITE_URL}) · [📚 Archive]({SITE_URL}archive.html) · [📡 RSS Feed]({SITE_URL}feed.xml) · [🌐 简体中文](README.md)**
+
+</div>
 """
 
 
@@ -302,26 +570,47 @@ def render_archive_md(ranked, today, seed_mode, growth_days, desc_map):
 
 
 CSS = """
-*{box-sizing:border-box}body{margin:0;background:#0d1117;color:#e6edf3;
-font-family:-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif}
-.wrap{max-width:1080px;margin:0 auto;padding:32px 20px 56px}
-h1{font-size:34px;margin:8px 0 6px}h1 .gold{color:#d4af37}
-.sub{color:#8b949e;margin:0 0 8px}.date{color:#d4af37;font-weight:600}
+*{box-sizing:border-box}body{margin:0;background:#0a0f1a;color:#e6edf3;
+font-family:-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;
+font-variant-numeric:tabular-nums}
+header.hero{position:relative;overflow:hidden;text-align:center;
+padding:58px 20px 42px;border-bottom:1px solid #2a2415;
+background:radial-gradient(760px 320px at 50% -130px,rgba(232,179,61,.16),transparent 65%),
+radial-gradient(520px 240px at 88% -70px,rgba(232,179,61,.07),transparent 65%),
+linear-gradient(180deg,#10131c,#0a0f1a)}
+header.hero::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;
+background:linear-gradient(90deg,#b8860b,#f2c94c,#b8860b)}
+.kicker{letter-spacing:.42em;text-indent:.42em;color:#e8b33d;font-size:12px;
+font-weight:700;font-family:ui-monospace,Menlo,Consolas,monospace}
+h1{font-size:clamp(30px,5.4vw,46px);margin:14px 0 8px;line-height:1.15}
+h1 .gold{color:#f2c94c}
+.sub{color:#94a3b8;margin:4px 0;font-size:15px}
+.date{display:inline-block;margin-top:16px;padding:6px 16px;border-radius:999px;
+border:1px solid #4a3d16;background:rgba(232,179,61,.08);color:#f2c94c;
+font-weight:600;font-size:14px}
+.wrap{max-width:1080px;margin:0 auto;padding:28px 20px 56px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));
-gap:14px;margin:24px 0}
-.card{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:16px}
-.card .rank{color:#d4af37;font-weight:700;font-size:20px}
+gap:14px;margin:8px 0 24px}
+.card{background:linear-gradient(180deg,#141926,#10131c);border:1px solid #262d3d;
+border-radius:16px;padding:18px;box-shadow:0 1px 2px rgba(0,0,0,.4),
+0 12px 28px -18px rgba(0,0,0,.7);transition:border-color .15s,transform .15s}
+.card:hover{border-color:#4a3d16;transform:translateY(-2px)}
+.card .rank{color:#e8b33d;font-weight:800;font-size:20px;margin-right:8px}
+.card.top1{border-color:#8a6d1f}.card.top1 .rank{color:#f2c94c}
+.card.top2 .rank{color:#c0c8d4}.card.top3 .rank{color:#d08a4e}
 .card a{color:#e6edf3;text-decoration:none;font-weight:600;word-break:break-all}
-.card a:hover{color:#d4af37}.meta{color:#8b949e;font-size:13px;margin:8px 0}
+.card a:hover{color:#f2c94c}.meta{color:#8b949e;font-size:13px;margin:8px 0}
 .growth{color:#3fb950;font-weight:700}.desc{color:#c9d1d9;font-size:14px;
 line-height:1.55;margin:0}
 .row{display:flex;gap:14px;align-items:baseline;padding:9px 4px;
-border-bottom:1px solid #21262d;font-size:14px}
-.row .n{color:#d4af37;width:34px;text-align:right;font-weight:700}
+border-bottom:1px solid #1c2230;font-size:14px}
+.row .n{color:#e8b33d;width:34px;text-align:right;font-weight:700}
 .row a{color:#e6edf3;text-decoration:none;font-weight:600}
+.row a:hover{color:#f2c94c}
 .row .m{color:#8b949e;margin-left:auto;white-space:nowrap}
-footer{margin-top:40px;color:#8b949e;font-size:14px;line-height:1.8}
-footer a{color:#d4af37}
+footer{margin-top:40px;color:#8b949e;font-size:14px;line-height:1.8;
+border-top:1px solid #1c2230;padding-top:20px}
+footer a{color:#f2c94c}
 """
 
 
@@ -336,8 +625,9 @@ def render_index(ranked, today, seed_mode, growth_days, desc_map):
             desc = desc[:140] + "…"
         g = growth_str(c, seed_mode)
         if i <= 20:
+            medal = f" top{i}" if i <= 3 else ""
             cards.append(
-                f'<div class="card"><span class="rank">#{i}</span> '
+                f'<div class="card{medal}"><span class="rank">#{i}</span> '
                 f'<a href="{html.escape(c["html_url"])}">{html.escape(c["full_name"])}</a>'
                 f'<div class="meta"><span class="growth">{g}</span> · '
                 f'★ {c["stars"]:,} · {html.escape(str(c["language"]))} · '
@@ -380,10 +670,13 @@ def render_index(ranked, today, seed_mode, growth_days, desc_map):
 <style>{CSS}</style>
 </head>
 <body>
-<div class="wrap">
+<header class="hero">
+<div class="kicker">CRYPTO &amp; WEB3 DAILY RANK</div>
 <h1>币圈 &amp; Web3 <span class="gold">每日飙升榜</span></h1>
-<p class="sub">GitHub 上涨得最快的加密货币与 Web3 开源项目 · Top 50</p>
+<p class="sub">GitHub 上涨得最快的加密货币与 Web3 开源项目 · Top 50 · 每天 08:00 更新</p>
 <p class="date">{d}（北京时间）· {note}</p>
+</header>
+<div class="wrap">
 <div class="grid">
 {''.join(cards)}
 </div>
@@ -595,10 +888,18 @@ def generate(root, candidates, today):
           json.dumps(snapshots, ensure_ascii=False, indent=1, sort_keys=True))
     write(root / "data/translations.json",
           json.dumps(cache, ensure_ascii=False, indent=1, sort_keys=True))
+    archive_list = archive_dates(root)
+    if today.isoformat() not in archive_list:
+        archive_list.append(today.isoformat())
+    write(root / "assets/banner.svg", render_banner(ranked, today))
+    write(root / "assets/share-card.svg",
+          render_share_card(ranked, today, seed_mode))
     write(root / "README.md", render_readme(
-        ranked, today, seed_mode, growth_days, "zh", desc_zh, untranslated))
+        ranked, today, seed_mode, growth_days, "zh", desc_zh, untranslated,
+        archive_list))
     write(root / "README.en.md", render_readme(
-        ranked, today, seed_mode, growth_days, "en", desc_en, False))
+        ranked, today, seed_mode, growth_days, "en", desc_en, False,
+        archive_list))
     write(root / f"archive/{today:%Y}/{today:%m}/{today.isoformat()}.md",
           render_archive_md(ranked, today, seed_mode, growth_days, desc_zh))
     write(root / "docs/index.html",
