@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://store-app-app.github.io/crypto-daily-rank/sitemap.xml
