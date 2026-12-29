@@ -2,7 +2,9 @@ name: Daily crypto rank update
 
 on:
   schedule:
-    - cron: "0 0 * * *" # 08:00 Asia/Shanghai
+    - cron: "0 0 * * *" # 08:00 Asia/Shanghai (primary)
+    - cron: "17 0 * * *" # 08:17 Asia/Shanghai (backup if primary is dropped)
+    - cron: "47 0 * * *" # 08:47 Asia/Shanghai (backup)
   workflow_dispatch:
 
 permissions:
@@ -17,16 +19,31 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Skip backup runs when today's rank already exists
+        id: guard
+        run: |
+          TODAY=$(TZ=Asia/Shanghai date +%F)
+          ARCHIVE="archive/$(TZ=Asia/Shanghai date +%Y/%m)/$TODAY.md"
+          if [ "${{ github.event_name }}" = "schedule" ] && [ -f "$ARCHIVE" ]; then
+            echo "Today's rank already generated ($ARCHIVE); skipping backup run."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/setup-python@v5
+        if: steps.guard.outputs.skip != 'true'
         with:
           python-version: "3.12"
       - name: Install Pillow (optional, for OG image)
+        if: steps.guard.outputs.skip != 'true'
         run: pip install pillow || true
       - name: Generate today's rank
+        if: steps.guard.outputs.skip != 'true'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/update_rank.py
       - name: Commit only when content changed
+        if: steps.guard.outputs.skip != 'true'
         run: |
           if git diff --quiet && [ -z "$(git status --porcelain)" ]; then
             echo "No changes today."
