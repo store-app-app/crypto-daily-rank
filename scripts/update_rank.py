@@ -182,9 +182,9 @@ def growth_str(c, seed_mode):
     return f"+{g:,}" if g > 0 else f"{g:,}"
 
 
-def render_table(ranked, seed_mode, lang, desc_map):
+def render_table(ranked, seed_mode, lang, desc_map, growth_label=None):
     if lang == "zh":
-        head = "| 名次 | 项目 | 今日涨幅 | 总 Star | 语言 | 分类 | 描述 |"
+        head = f"| 名次 | 项目 | {growth_label or '今日涨幅'} | 总 Star | 语言 | 分类 | 描述 |"
     else:
         head = "| # | Project | Growth | Total Stars | Language | Category | Description |"
     lines = [head, "| ---: | --- | ---: | ---: | --- | --- | --- |"]
@@ -293,25 +293,40 @@ def render_category_glance(ranked, seed_mode, lang):
     return "\n\n".join(blocks)
 
 
-def render_archive_links(archive_list, lang):
-    """Most recent 7 editions, newest first; dates are ISO strings."""
-    dates = sorted(set(archive_list), reverse=True)[:7]
-    if not dates:
-        return "- —"
-    lines = []
-    for ds in dates:
-        y, m, _ = ds.split("-")
-        label = f"{ds} · 日榜" if lang == "zh" else f"{ds} · Daily"
-        lines.append(f"- [{label}](archive/{y}/{m}/{ds}.md)")
+def render_archive_links(archive_list, weekly_list, lang):
+    """Fixed-height two-column table: latest 7 daily | latest 4 weekly.
+
+    Missing editions are padded with — so the README block never grows.
+    """
+    daily = sorted(set(archive_list), reverse=True)[:7]
+    weekly = sorted(set(weekly_list), reverse=True)[:4]
+    head = ("| 最近 7 期日榜 | 最近 4 期周榜 |" if lang == "zh"
+            else "| Latest 7 Daily | Latest 4 Weekly |")
+    lines = [head, "|---|---|"]
+    for i in range(7):
+        if i < len(daily):
+            ds = daily[i]
+            y, m, _ = ds.split("-")
+            kind = "日榜" if lang == "zh" else "Daily"
+            left = f"[{ds} · {kind}](archive/{y}/{m}/{ds}.md)"
+        else:
+            left = "—"
+        if i < len(weekly):
+            ds = weekly[i]
+            kind = "周榜" if lang == "zh" else "Weekly"
+            right = f"[{ds} · {kind}](archive/weekly/{ds}.md)"
+        else:
+            right = "—"
+        lines.append(f"| {left} | {right} |")
     return "\n".join(lines)
 
 
 def render_readme(ranked, today, seed_mode, growth_days, lang, desc_map,
-                  untranslated, archive_list=()):
+                  untranslated, archive_list=(), weekly_list=()):
     d = today.isoformat()
     table = render_table(ranked, seed_mode, lang, desc_map)
     glance = render_category_glance(ranked, seed_mode, lang)
-    archive_links = render_archive_links(archive_list, lang)
+    archive_links = render_archive_links(archive_list, weekly_list, lang)
     if lang == "zh":
         note = ("首期按总 Star 排序，明日起为 24 小时涨幅。"
                 if seed_mode else
@@ -569,6 +584,35 @@ def render_archive_md(ranked, today, seed_mode, growth_days, desc_map):
             + render_table(ranked, seed_mode, "zh", desc_map) + "\n")
 
 
+def build_weekly(candidates, snapshots, today):
+    """Weekly Top 50 by ~7-day growth; None when no usable snapshot.
+
+    Picks the prior snapshot closest to 7 days ago and requires it to be
+    at least 5 days old, otherwise the weekly board would be meaningless.
+    Returns (ranked, growth_days) with growth set on each candidate copy.
+    """
+    target = today - timedelta(days=7)
+    prior = [d for d in snapshots if d < today.isoformat()]
+    if not prior:
+        return None
+    base = min(prior, key=lambda d: abs((date.fromisoformat(d) - target).days))
+    gap = (today - date.fromisoformat(base)).days
+    if gap < 5:
+        return None
+    pool = [dict(c) for c in candidates]
+    ranked, _, _ = build_ranking(pool, {base: snapshots[base]}, today)
+    return ranked, gap
+
+
+def render_weekly_md(ranked, today, growth_days, desc_map):
+    d = today.isoformat()
+    return (f"# 币圈 & Web3 每周飙升榜（周榜） · {d}\n\n"
+            f"> 按最近 {growth_days} 天 Star 涨幅排序，每周一更新。"
+            f"[返回仓库]({REPO_URL}) · "
+            f"[加密货币入门指南]({GUIDE_URL})\n\n"
+            + render_table(ranked, False, "zh", desc_map, "本周涨幅") + "\n")
+
+
 CSS = """
 *{box-sizing:border-box}body{margin:0;background:#0a0f1a;color:#e6edf3;
 font-family:-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;
@@ -611,6 +655,18 @@ border-bottom:1px solid #1c2230;font-size:14px}
 footer{margin-top:40px;color:#8b949e;font-size:14px;line-height:1.8;
 border-top:1px solid #1c2230;padding-top:20px}
 footer a{color:#f2c94c}
+details.month{border:1px solid #262d3d;border-radius:14px;margin:12px 0;
+background:#10131c;padding:6px 16px 14px}
+details.month summary{cursor:pointer;font-weight:700;font-size:16px;
+padding:10px 2px;color:#e6edf3}
+details.month summary .cnt{color:#8b949e;font-weight:400;font-size:13px}
+.days{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-top:8px}
+.days a{display:block;text-align:center;padding:9px 2px;border:1px solid #262d3d;
+border-radius:10px;color:#c9d1d9;text-decoration:none;font-size:13px;
+font-family:ui-monospace,Menlo,Consolas,monospace}
+.days a:hover{border-color:#4a3d16;color:#f2c94c}
+.days a.weekly{border-color:#8a6d1f;color:#f2c94c;font-weight:700;
+background:rgba(232,179,61,.08)}
 """
 
 
@@ -692,23 +748,79 @@ def render_index(ranked, today, seed_mode, growth_days, desc_map):
 
 
 def archive_dates(root):
+    """Daily archive dates (archive/YYYY/MM/*.md), newest first."""
     base = root / "archive"
     dates = []
     if base.exists():
         for p in base.rglob("*.md"):
+            if "weekly" in p.parts:
+                continue
             if re.fullmatch(r"\d{4}-\d{2}-\d{2}", p.stem):
                 dates.append(p.stem)
-    return sorted(dates, reverse=True)
+    return sorted(set(dates), reverse=True)
+
+
+def weekly_dates(root):
+    """Weekly archive dates (archive/weekly/*.md), newest first."""
+    base = root / "archive" / "weekly"
+    dates = []
+    if base.exists():
+        for p in base.glob("*.md"):
+            if re.fullmatch(r"\d{4}-\d{2}-\d{2}", p.stem):
+                dates.append(p.stem)
+    return sorted(set(dates), reverse=True)
+
+
+def group_by_month(daily, weekly):
+    """[(YYYY-MM, [daily dates asc], [weekly dates asc]), ...] newest month first."""
+    months = {}
+    for d in daily:
+        months.setdefault(d[:7], ([], []))[0].append(d)
+    for d in weekly:
+        months.setdefault(d[:7], ([], []))[1].append(d)
+    return [(ym, sorted(v[0]), sorted(v[1]))
+            for ym, v in sorted(months.items(), reverse=True)]
+
+
+def render_archive_readme(root):
+    """archive/README.md index, grouped by year-month."""
+    lines = ["# 历史归档 · 币圈 & Web3 每日飙升榜", "",
+             "每日榜单按年月归档；每周一另有周榜（按 7 天 Star 涨幅）。"
+             "站点版归档页按月折叠，见仓库 README 的全部归档链接。", ""]
+    groups = group_by_month(archive_dates(root), weekly_dates(root))
+    if not groups:
+        lines.append("暂无归档。")
+    for ym, daily, weekly in groups:
+        y, m = ym.split("-")
+        lines += [f"## {y} 年 {int(m)} 月", ""]
+        for d in reversed(daily):
+            lines.append(f"- [{d} · 日榜]({y}/{m}/{d}.md)")
+        for d in reversed(weekly):
+            lines.append(f"- [{d} · 周榜](weekly/{d}.md)")
+        lines.append("")
+    return "\n".join(lines).rstrip() + "\n"
 
 
 def render_archive_index(root):
-    rows = []
-    for d in archive_dates(root):
-        y, m, _ = d.split("-")
-        url = f"{REPO_URL}/blob/main/archive/{y}/{m}/{d}.md"
-        rows.append(f'<div class="row"><span class="n">·</span>'
-                    f'<a href="{url}">{d} 榜单</a></div>')
-    body = "\n".join(rows) or "<p>暂无归档。</p>"
+    groups = group_by_month(archive_dates(root), weekly_dates(root))
+    blocks = []
+    for i, (ym, daily, weekly) in enumerate(groups):
+        y, m = ym.split("-")
+        chips = []
+        for d in daily:
+            url = f"{REPO_URL}/blob/main/archive/{y}/{m}/{d}.md"
+            chips.append(f'<a href="{url}" title="{d} · 日榜">{d[5:]}</a>')
+        for d in weekly:
+            url = f"{REPO_URL}/blob/main/archive/weekly/{d}.md"
+            chips.append(f'<a class="weekly" href="{url}" '
+                         f'title="{d} · 周榜">周榜 {d[5:]}</a>')
+        open_attr = " open" if i == 0 else ""
+        blocks.append(
+            f'<details class="month"{open_attr}>'
+            f"<summary>{y} 年 {int(m)} 月 "
+            f'<span class="cnt">（日榜 {len(daily)} 期 · 周榜 {len(weekly)} 期）</span>'
+            f'</summary><div class="days">{"".join(chips)}</div></details>')
+    body = "\n".join(blocks) or "<p>暂无归档。</p>"
     return f"""<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
@@ -888,20 +1000,36 @@ def generate(root, candidates, today):
           json.dumps(snapshots, ensure_ascii=False, indent=1, sort_keys=True))
     write(root / "data/translations.json",
           json.dumps(cache, ensure_ascii=False, indent=1, sort_keys=True))
+    weekly = build_weekly(candidates, snapshots, today) \
+        if today.weekday() == 0 else None
+    if weekly:
+        for c in weekly[0]:
+            if c["full_name"] not in desc_zh:
+                zh, _ = translate_zh(c["description"], cache)
+                desc_zh[c["full_name"]] = zh
+        write(root / "data/translations.json",
+              json.dumps(cache, ensure_ascii=False, indent=1, sort_keys=True))
     archive_list = archive_dates(root)
     if today.isoformat() not in archive_list:
         archive_list.append(today.isoformat())
+    weekly_list = weekly_dates(root)
+    if weekly and today.isoformat() not in weekly_list:
+        weekly_list.append(today.isoformat())
     write(root / "assets/banner.svg", render_banner(ranked, today))
     write(root / "assets/share-card.svg",
           render_share_card(ranked, today, seed_mode))
     write(root / "README.md", render_readme(
         ranked, today, seed_mode, growth_days, "zh", desc_zh, untranslated,
-        archive_list))
+        archive_list, weekly_list))
     write(root / "README.en.md", render_readme(
         ranked, today, seed_mode, growth_days, "en", desc_en, False,
-        archive_list))
+        archive_list, weekly_list))
     write(root / f"archive/{today:%Y}/{today:%m}/{today.isoformat()}.md",
           render_archive_md(ranked, today, seed_mode, growth_days, desc_zh))
+    if weekly:
+        write(root / f"archive/weekly/{today.isoformat()}.md",
+              render_weekly_md(weekly[0], today, weekly[1], desc_zh))
+    write(root / "archive/README.md", render_archive_readme(root))
     write(root / "docs/index.html",
           render_index(ranked, today, seed_mode, growth_days, desc_zh))
     write(root / "docs/archive.html", render_archive_index(root))
