@@ -39,27 +39,27 @@ Tracking open-source momentum across DeFi, wallets, trading tools, and chain eco
 
 | # | Project | Growth | Total Stars | Language | Category | Description |
 | ---: | --- | ---: | ---: | --- | --- | --- |
-| 1 | [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) | +80 | 77,186 | Python | DeFi | Open Data Platform for analysts, quants and AI agents. |
-| 2 | [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade) | +60 | 58,544 | Python | Trading Tools | Free, open source crypto trading bot |
+| 1 | [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) | +81 | 77,187 | Python | DeFi | Open Data Platform for analysts, quants and AI agents. |
+| 2 | [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade) | +62 | 58,546 | Python | Trading Tools | Free, open source crypto trading bot |
 | 3 | [krakenfx/kraken-cli](https://github.com/krakenfx/kraken-cli) | +56 | 1,278 | Rust | Trading Tools | Trade crypto, tokenized stocks, forex and futures on Kraken from your terminal or your AI … |
-| 4 | [Felipeellis/gforce-m-tron-pro](https://github.com/Felipeellis/gforce-m-tron-pro) | +54 | 506 | Rust | Wallet | Monitors and tunes PC performance with real-time hardware telemetry and one-click optimiza… |
-| 5 | [ashokworks99/lunary-llm](https://github.com/ashokworks99/lunary-llm) | +52 | 509 | Rust | Wallet | Lunary is open-source LLM observability software for developers to trace prompts, monitor … |
-| 6 | [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) | +45 | 31,927 | Python | Trading Tools | A curated list of insanely awesome libraries, packages and resources for Quants (Quantitat… |
+| 4 | [Felipeellis/gforce-m-tron-pro](https://github.com/Felipeellis/gforce-m-tron-pro) | +56 | 508 | Rust | Wallet | Monitors and tunes PC performance with real-time hardware telemetry and one-click optimiza… |
+| 5 | [ashokworks99/lunary-llm](https://github.com/ashokworks99/lunary-llm) | +54 | 511 | Rust | Wallet | Lunary is open-source LLM observability software for developers to trace prompts, monitor … |
+| 6 | [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) | +46 | 31,928 | Python | Trading Tools | A curated list of insanely awesome libraries, packages and resources for Quants (Quantitat… |
 | 7 | [maheshroberts/liquid-sonics-cinematic-rooms](https://github.com/maheshroberts/liquid-sonics-cinematic-rooms) | +44 | 506 | Rust | DeFi | Liquid Sonics Cinematic Rooms brings the company's surround reverb engine to Windows post-… |
 | 8 | [nabilfoster1/anchor-browser](https://github.com/nabilfoster1/anchor-browser) | +44 | 505 | Rust | Wallet | Anchor Browser is a cloud browser that gives AI agents controlled access to web pages for … |
-| 9 | [zhiran233/bitcoin-quantum-resilience](https://github.com/zhiran233/bitcoin-quantum-resilience) | +37 | 1,287 | Python | Other | Post-quantum BTC transaction authorization using P2MR and ML-DSA-65 |
-| 10 | [ajay-labs-7/liquid-sonics-seventh-heaven](https://github.com/ajay-labs-7/liquid-sonics-seventh-heaven) | +37 | 491 | Rust | DeFi | For mixing and mastering engineers, Liquid Sonics Seventh Heaven is the Windows reverb plu… |
+| 9 | [zhiran233/bitcoin-quantum-resilience](https://github.com/zhiran233/bitcoin-quantum-resilience) | +38 | 1,288 | Python | Other | Post-quantum BTC transaction authorization using P2MR and ML-DSA-65 |
+| 10 | [ajay-labs-7/liquid-sonics-seventh-heaven](https://github.com/ajay-labs-7/liquid-sonics-seventh-heaven) | +38 | 492 | Rust | DeFi | For mixing and mastering engineers, Liquid Sonics Seventh Heaven is the Windows reverb plu… |
 | 11 | [mnemox-ai/tradememory-protocol](https://github.com/mnemox-ai/tradememory-protocol) | +34 | 1,526 | Python | Trading Tools | Decision audit trail + persistent memory for AI trading agents. Outcome-weighted recall, t… |
 | 12 | [alsk1992/CloddsBot](https://github.com/alsk1992/CloddsBot) | +32 | 3,241 | TypeScript | Trading Tools | Open Source AI trading agent that operates autonomously across 1000+ markets - Polymarket,… |
 | 13 | [QuantConnect/Lean](https://github.com/QuantConnect/Lean) | +22 | 23,225 | C# | Trading Tools | Lean Algorithmic Trading Engine by QuantConnect (Python, C#) |
 | 14 | [paperswithbacktest/awesome-systematic-trading](https://github.com/paperswithbacktest/awesome-systematic-trading) | +22 | 16,766 | Python | Trading Tools | A curated list of awesome libraries, packages, strategies, books, blogs, tutorials for sys… |
 | 15 | [vybenetwork/solana-mcp-vybe](https://github.com/vybenetwork/solana-mcp-vybe) | +22 | 3,793 | — | Chain Ecosystems | Public Solana MCP registry metadata for Vybe Solana API |
-| 16 | [polakowo/vectorbt](https://github.com/polakowo/vectorbt) | +20 | 10,363 | Python | Trading Tools | The research engine that gives you an unfair advantage. Run thousands of trading ideas bef… |
-| 17 | [vybenetwork/solana-swap-api](https://github.com/vybenetwork/solana-swap-api) | +20 | 3,678 | JavaScript | Trading Tools | Solana Swap API & Router |
-| 18 | [blsssdsavip/ai-trading-desk](https://github.com/blsssdsavip/ai-trading-desk) | +19 | 176 | Python | Trading Tools | A full AI trading desk on any model, in one repo: Grok Bots, open-source bots, MCP servers… |
+| 16 | [blsssdsavip/ai-trading-desk](https://github.com/blsssdsavip/ai-trading-desk) | +21 | 178 | Python | Trading Tools | A full AI trading desk on any model, in one repo: Grok Bots, open-source bots, MCP servers… |
+| 17 | [polakowo/vectorbt](https://github.com/polakowo/vectorbt) | +20 | 10,363 | Python | Trading Tools | The research engine that gives you an unfair advantage. Run thousands of trading ideas bef… |
+| 18 | [vybenetwork/solana-swap-api](https://github.com/vybenetwork/solana-swap-api) | +20 | 3,678 | JavaScript | Trading Tools | Solana Swap API & Router |
 | 19 | [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) | +15 | 14,741 | Python | Other | The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategi… |
 | 20 | [BYTEX-TRADE/bytex](https://github.com/BYTEX-TRADE/bytex) | +15 | 1,079 | C# | Trading Tools | Event-driven algorithmic trading engine for .NET. Write a strategy once and run it unchang… |
-| 21 | [ccxt/ccxt](https://github.com/ccxt/ccxt) | +11 | 45,415 | Python | Trading Tools | A unified trading API with more than 100 crypto exchanges and prediction markets in JavaSc… |
+| 21 | [ccxt/ccxt](https://github.com/ccxt/ccxt) | +12 | 45,416 | Python | Trading Tools | A unified trading API with more than 100 crypto exchanges and prediction markets in JavaSc… |
 | 22 | [nekt0/free-trading-apis](https://github.com/nekt0/free-trading-apis) | +11 | 426 | JavaScript | Trading Tools | OpenTape — 42 free trading API endpoints from 12 providers. Track forecasts for 20 crypto … |
 | 23 | [hummingbot/hummingbot](https://github.com/hummingbot/hummingbot) | +10 | 21,928 | Python | Trading Tools | Open source software that helps you create and deploy high-frequency crypto trading bots |
 | 24 | [bbfamily/abu](https://github.com/bbfamily/abu) | +10 | 19,488 | Python | Trading Tools | 阿布量化交易系统(股票，期权，期货，比特币，机器学习) 基于python的开源量化交易，量化投资架构 |
@@ -69,14 +69,14 @@ Tracking open-source momentum across DeFi, wallets, trading tools, and chain eco
 | 28 | [elizaOS/eliza](https://github.com/elizaOS/eliza) | +7 | 20,026 | TypeScript | Other | Open source agentic operating system |
 | 29 | [wangzhe3224/awesome-systematic-trading](https://github.com/wangzhe3224/awesome-systematic-trading) | +7 | 5,594 | HTML | Trading Tools | A curated list of insanely awesome libraries, packages and resources for systematic tradin… |
 | 30 | [marketcalls/openalgo](https://github.com/marketcalls/openalgo) | +7 | 3,246 | Python | Trading Tools | The Open Source Trading Ecosystem for Everyone. |
-| 31 | [i2p/i2p.i2p](https://github.com/i2p/i2p.i2p) | +7 | 2,810 | Java | Other | I2P is an anonymizing network, offering a simple layer that identity-sensitive application… |
-| 32 | [lit26/finvizfinance](https://github.com/lit26/finvizfinance) | +7 | 1,864 | Python | Other | Finviz analysis python library. |
-| 33 | [galleonlabs/hypergrok-trading-desk](https://github.com/galleonlabs/hypergrok-trading-desk) | +7 | 800 | Python | Trading Tools | HyperGrok gives an AI agent seven desk roles and 17 skills for Hyperliquid. Research needs… |
-| 34 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | +6 | 92,586 | C++ | Chain Ecosystems | Bitcoin Core integration/staging tree |
-| 35 | [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum) | +6 | 51,531 | Go | Chain Ecosystems | Go implementation of the Ethereum protocol |
-| 36 | [NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx) | +6 | 13,495 | Go | Trading Tools | Your AI trading terminal assistant for US stocks, commodities, forex, and crypto. |
-| 37 | [monero-project/monero](https://github.com/monero-project/monero) | +6 | 11,106 | C++ | Chain Ecosystems | Monero: the secure, private, untraceable cryptocurrency |
-| 38 | [remix-project-org/remix-project](https://github.com/remix-project-org/remix-project) | +6 | 3,139 | TypeScript | Chain Ecosystems | Remix Web3 is a browser-based platform that enables users to build Ethereum contracts with… |
+| 31 | [remix-project-org/remix-project](https://github.com/remix-project-org/remix-project) | +7 | 3,140 | TypeScript | Chain Ecosystems | Remix Web3 is a browser-based platform that enables users to build Ethereum contracts with… |
+| 32 | [i2p/i2p.i2p](https://github.com/i2p/i2p.i2p) | +7 | 2,810 | Java | Other | I2P is an anonymizing network, offering a simple layer that identity-sensitive application… |
+| 33 | [lit26/finvizfinance](https://github.com/lit26/finvizfinance) | +7 | 1,864 | Python | Other | Finviz analysis python library. |
+| 34 | [galleonlabs/hypergrok-trading-desk](https://github.com/galleonlabs/hypergrok-trading-desk) | +7 | 800 | Python | Trading Tools | HyperGrok gives an AI agent seven desk roles and 17 skills for Hyperliquid. Research needs… |
+| 35 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | +6 | 92,586 | C++ | Chain Ecosystems | Bitcoin Core integration/staging tree |
+| 36 | [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum) | +6 | 51,531 | Go | Chain Ecosystems | Go implementation of the Ethereum protocol |
+| 37 | [NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx) | +6 | 13,495 | Go | Trading Tools | Your AI trading terminal assistant for US stocks, commodities, forex, and crypto. |
+| 38 | [monero-project/monero](https://github.com/monero-project/monero) | +6 | 11,106 | C++ | Chain Ecosystems | Monero: the secure, private, untraceable cryptocurrency |
 | 39 | [Carm1ne6/quant-strategies](https://github.com/Carm1ne6/quant-strategies) | +6 | 520 | Python | Trading Tools | The quant playbook your AI runs: a GPT-6.3 Astra agent that works the desk alone, 14 strat… |
 | 40 | [swcstudiospace/PumpDesk](https://github.com/swcstudiospace/PumpDesk) | +6 | 355 | Python | DeFi | PumpDesk: the Actuarial Hedging Desk for Memecoin and Cryptocurrency. A self-learning, sel… |
 | 41 | [ctf-wiki/ctf-wiki](https://github.com/ctf-wiki/ctf-wiki) | +5 | 9,862 | Python | Other | Come and join us, we need you! |
@@ -98,21 +98,21 @@ The three highest-ranked projects per category in today's Top 50:
 
 ### 💱 DeFi
 
-- [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) · +80 · ★ 77,186
+- [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) · +81 · ★ 77,187
 - [maheshroberts/liquid-sonics-cinematic-rooms](https://github.com/maheshroberts/liquid-sonics-cinematic-rooms) · +44 · ★ 506
-- [ajay-labs-7/liquid-sonics-seventh-heaven](https://github.com/ajay-labs-7/liquid-sonics-seventh-heaven) · +37 · ★ 491
+- [ajay-labs-7/liquid-sonics-seventh-heaven](https://github.com/ajay-labs-7/liquid-sonics-seventh-heaven) · +38 · ★ 492
 
 ### 👛 Wallet
 
-- [Felipeellis/gforce-m-tron-pro](https://github.com/Felipeellis/gforce-m-tron-pro) · +54 · ★ 506
-- [ashokworks99/lunary-llm](https://github.com/ashokworks99/lunary-llm) · +52 · ★ 509
+- [Felipeellis/gforce-m-tron-pro](https://github.com/Felipeellis/gforce-m-tron-pro) · +56 · ★ 508
+- [ashokworks99/lunary-llm](https://github.com/ashokworks99/lunary-llm) · +54 · ★ 511
 - [nabilfoster1/anchor-browser](https://github.com/nabilfoster1/anchor-browser) · +44 · ★ 505
 
 ### 📊 Trading Tools
 
-- [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade) · +60 · ★ 58,544
+- [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade) · +62 · ★ 58,546
 - [krakenfx/kraken-cli](https://github.com/krakenfx/kraken-cli) · +56 · ★ 1,278
-- [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) · +45 · ★ 31,927
+- [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) · +46 · ★ 31,928
 
 ### ⛓️ Chain Ecosystems
 
