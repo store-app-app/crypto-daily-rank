@@ -60,8 +60,8 @@ Tracking open-source momentum across DeFi, wallets, trading tools, and chain eco
 | 19 | [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) | +15 | 14,741 | Python | Other | The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategi… |
 | 20 | [BYTEX-TRADE/bytex](https://github.com/BYTEX-TRADE/bytex) | +15 | 1,079 | C# | Trading Tools | Event-driven algorithmic trading engine for .NET. Write a strategy once and run it unchang… |
 | 21 | [ccxt/ccxt](https://github.com/ccxt/ccxt) | +12 | 45,416 | Python | Trading Tools | A unified trading API with more than 100 crypto exchanges and prediction markets in JavaSc… |
-| 22 | [nekt0/free-trading-apis](https://github.com/nekt0/free-trading-apis) | +11 | 426 | JavaScript | Trading Tools | OpenTape — 42 free trading API endpoints from 12 providers. Track forecasts for 20 crypto … |
-| 23 | [hummingbot/hummingbot](https://github.com/hummingbot/hummingbot) | +10 | 21,928 | Python | Trading Tools | Open source software that helps you create and deploy high-frequency crypto trading bots |
+| 22 | [hummingbot/hummingbot](https://github.com/hummingbot/hummingbot) | +11 | 21,929 | Python | Trading Tools | Open source software that helps you create and deploy high-frequency crypto trading bots |
+| 23 | [nekt0/free-trading-apis](https://github.com/nekt0/free-trading-apis) | +11 | 426 | JavaScript | Trading Tools | OpenTape — 42 free trading API endpoints from 12 providers. Track forecasts for 20 crypto … |
 | 24 | [bbfamily/abu](https://github.com/bbfamily/abu) | +10 | 19,488 | Python | Trading Tools | 阿布量化交易系统(股票，期权，期货，比特币，机器学习) 基于python的开源量化交易，量化投资架构 |
 | 25 | [MinerProxyPro/TCMinerProxy](https://github.com/MinerProxyPro/TCMinerProxy) | +10 | 1,803 | Rust | Chain Ecosystems | TCMinerProxy｜Rust 全新独立架构 Stratum 矿池代理中转工具 / Stratum pool proxy & relay built with Rust，支持算… |
 | 26 | [getumbrel/umbrel](https://github.com/getumbrel/umbrel) | +9 | 12,787 | TypeScript | Chain Ecosystems | An elegant home server OS. Run AI agents, store your files, backup your photos, and do mor… |
