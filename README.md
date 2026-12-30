@@ -45,8 +45,8 @@
 | 4 | [Felipeellis/gforce-m-tron-pro](https://github.com/Felipeellis/gforce-m-tron-pro) | +56 | 508 | Rust | 钱包 | 通过 Windows 桌面应用程序 Gforce M Tron Pro 中的实时硬件遥测和一键优化来监控和调整 PC 性能。 |
 | 5 | [ashokworks99/lunary-llm](https://github.com/ashokworks99/lunary-llm) | +54 | 511 | Rust | 钱包 | Lunary 是开源 LLM 可观察性软件，供开发人员跟踪提示、监控使用情况并评估生产中的模型响应。 |
 | 6 | [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) | +46 | 31,928 | Python | 交易工具 | 为 Quants（定量金融）提供的超棒库、软件包和资源的精选列表 |
-| 7 | [maheshroberts/liquid-sonics-cinematic-rooms](https://github.com/maheshroberts/liquid-sonics-cinematic-rooms) | +44 | 506 | Rust | DeFi | Liquid Sonics Cinematic Rooms 将公司的环绕混响引擎引入 Windows 后期制作套件，具有高达 7.1.6 通道布局和每个扬声器的房间控制。 |
-| 8 | [nabilfoster1/anchor-browser](https://github.com/nabilfoster1/anchor-browser) | +44 | 505 | Rust | 钱包 | Anchor Browser 是一款云浏览器，可让 AI 代理对网页进行受控访问，以实现自动浏览和数据任务。 |
+| 7 | [nabilfoster1/anchor-browser](https://github.com/nabilfoster1/anchor-browser) | +45 | 506 | Rust | 钱包 | Anchor Browser 是一款云浏览器，可让 AI 代理对网页进行受控访问，以实现自动浏览和数据任务。 |
+| 8 | [maheshroberts/liquid-sonics-cinematic-rooms](https://github.com/maheshroberts/liquid-sonics-cinematic-rooms) | +44 | 506 | Rust | DeFi | Liquid Sonics Cinematic Rooms 将公司的环绕混响引擎引入 Windows 后期制作套件，具有高达 7.1.6 通道布局和每个扬声器的房间控制。 |
 | 9 | [zhiran233/bitcoin-quantum-resilience](https://github.com/zhiran233/bitcoin-quantum-resilience) | +38 | 1,288 | Python | 其他 | 使用 P2MR 和 ML-DSA-65 进行后量子 BTC 交易授权 |
 | 10 | [ajay-labs-7/liquid-sonics-seventh-heaven](https://github.com/ajay-labs-7/liquid-sonics-seventh-heaven) | +38 | 492 | Rust | DeFi | 对于混音和母带工程师来说，Liquid Sonics Seventh Heaven 是一款 Windows 混响插件，可以模拟经典的工作室大厅和板。 |
 | 11 | [mnemox-ai/tradememory-protocol](https://github.com/mnemox-ai/tradememory-protocol) | +34 | 1,526 | Python | 交易工具 | 人工智能交易代理的决策审计跟踪+持久内存。结果加权召回、具有 RFC 3161 锚定功能的防篡改 SHA-256 链、20 个 MCP 工具。 |
@@ -106,7 +106,7 @@
 
 - [Felipeellis/gforce-m-tron-pro](https://github.com/Felipeellis/gforce-m-tron-pro) · +56 · ★ 508
 - [ashokworks99/lunary-llm](https://github.com/ashokworks99/lunary-llm) · +54 · ★ 511
-- [nabilfoster1/anchor-browser](https://github.com/nabilfoster1/anchor-browser) · +44 · ★ 505
+- [nabilfoster1/anchor-browser](https://github.com/nabilfoster1/anchor-browser) · +45 · ★ 506
 
 ### 📊 交易工具
 

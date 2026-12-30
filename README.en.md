@@ -45,8 +45,8 @@ Tracking open-source momentum across DeFi, wallets, trading tools, and chain eco
 | 4 | [Felipeellis/gforce-m-tron-pro](https://github.com/Felipeellis/gforce-m-tron-pro) | +56 | 508 | Rust | Wallet | Monitors and tunes PC performance with real-time hardware telemetry and one-click optimiza… |
 | 5 | [ashokworks99/lunary-llm](https://github.com/ashokworks99/lunary-llm) | +54 | 511 | Rust | Wallet | Lunary is open-source LLM observability software for developers to trace prompts, monitor … |
 | 6 | [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) | +46 | 31,928 | Python | Trading Tools | A curated list of insanely awesome libraries, packages and resources for Quants (Quantitat… |
-| 7 | [maheshroberts/liquid-sonics-cinematic-rooms](https://github.com/maheshroberts/liquid-sonics-cinematic-rooms) | +44 | 506 | Rust | DeFi | Liquid Sonics Cinematic Rooms brings the company's surround reverb engine to Windows post-… |
-| 8 | [nabilfoster1/anchor-browser](https://github.com/nabilfoster1/anchor-browser) | +44 | 505 | Rust | Wallet | Anchor Browser is a cloud browser that gives AI agents controlled access to web pages for … |
+| 7 | [nabilfoster1/anchor-browser](https://github.com/nabilfoster1/anchor-browser) | +45 | 506 | Rust | Wallet | Anchor Browser is a cloud browser that gives AI agents controlled access to web pages for … |
+| 8 | [maheshroberts/liquid-sonics-cinematic-rooms](https://github.com/maheshroberts/liquid-sonics-cinematic-rooms) | +44 | 506 | Rust | DeFi | Liquid Sonics Cinematic Rooms brings the company's surround reverb engine to Windows post-… |
 | 9 | [zhiran233/bitcoin-quantum-resilience](https://github.com/zhiran233/bitcoin-quantum-resilience) | +38 | 1,288 | Python | Other | Post-quantum BTC transaction authorization using P2MR and ML-DSA-65 |
 | 10 | [ajay-labs-7/liquid-sonics-seventh-heaven](https://github.com/ajay-labs-7/liquid-sonics-seventh-heaven) | +38 | 492 | Rust | DeFi | For mixing and mastering engineers, Liquid Sonics Seventh Heaven is the Windows reverb plu… |
 | 11 | [mnemox-ai/tradememory-protocol](https://github.com/mnemox-ai/tradememory-protocol) | +34 | 1,526 | Python | Trading Tools | Decision audit trail + persistent memory for AI trading agents. Outcome-weighted recall, t… |
@@ -106,7 +106,7 @@ The three highest-ranked projects per category in today's Top 50:
 
 - [Felipeellis/gforce-m-tron-pro](https://github.com/Felipeellis/gforce-m-tron-pro) · +56 · ★ 508
 - [ashokworks99/lunary-llm](https://github.com/ashokworks99/lunary-llm) · +54 · ★ 511
-- [nabilfoster1/anchor-browser](https://github.com/nabilfoster1/anchor-browser) · +44 · ★ 505
+- [nabilfoster1/anchor-browser](https://github.com/nabilfoster1/anchor-browser) · +45 · ★ 506
 
 ### 📊 Trading Tools
 
