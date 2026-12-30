@@ -39,19 +39,19 @@ Tracking open-source momentum across DeFi, wallets, trading tools, and chain eco
 
 | # | Project | Growth | Total Stars | Language | Category | Description |
 | ---: | --- | ---: | ---: | --- | --- | --- |
-| 1 | [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) | +81 | 77,187 | Python | DeFi | Open Data Platform for analysts, quants and AI agents. |
+| 1 | [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) | +82 | 77,188 | Python | DeFi | Open Data Platform for analysts, quants and AI agents. |
 | 2 | [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade) | +62 | 58,546 | Python | Trading Tools | Free, open source crypto trading bot |
-| 3 | [krakenfx/kraken-cli](https://github.com/krakenfx/kraken-cli) | +56 | 1,278 | Rust | Trading Tools | Trade crypto, tokenized stocks, forex and futures on Kraken from your terminal or your AI … |
-| 4 | [Felipeellis/gforce-m-tron-pro](https://github.com/Felipeellis/gforce-m-tron-pro) | +56 | 508 | Rust | Wallet | Monitors and tunes PC performance with real-time hardware telemetry and one-click optimiza… |
+| 3 | [Felipeellis/gforce-m-tron-pro](https://github.com/Felipeellis/gforce-m-tron-pro) | +58 | 510 | Rust | Wallet | Monitors and tunes PC performance with real-time hardware telemetry and one-click optimiza… |
+| 4 | [krakenfx/kraken-cli](https://github.com/krakenfx/kraken-cli) | +56 | 1,278 | Rust | Trading Tools | Trade crypto, tokenized stocks, forex and futures on Kraken from your terminal or your AI … |
 | 5 | [ashokworks99/lunary-llm](https://github.com/ashokworks99/lunary-llm) | +54 | 511 | Rust | Wallet | Lunary is open-source LLM observability software for developers to trace prompts, monitor … |
-| 6 | [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) | +46 | 31,928 | Python | Trading Tools | A curated list of insanely awesome libraries, packages and resources for Quants (Quantitat… |
+| 6 | [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) | +47 | 31,929 | Python | Trading Tools | A curated list of insanely awesome libraries, packages and resources for Quants (Quantitat… |
 | 7 | [nabilfoster1/anchor-browser](https://github.com/nabilfoster1/anchor-browser) | +45 | 506 | Rust | Wallet | Anchor Browser is a cloud browser that gives AI agents controlled access to web pages for … |
 | 8 | [maheshroberts/liquid-sonics-cinematic-rooms](https://github.com/maheshroberts/liquid-sonics-cinematic-rooms) | +44 | 506 | Rust | DeFi | Liquid Sonics Cinematic Rooms brings the company's surround reverb engine to Windows post-… |
-| 9 | [zhiran233/bitcoin-quantum-resilience](https://github.com/zhiran233/bitcoin-quantum-resilience) | +38 | 1,288 | Python | Other | Post-quantum BTC transaction authorization using P2MR and ML-DSA-65 |
+| 9 | [zhiran233/bitcoin-quantum-resilience](https://github.com/zhiran233/bitcoin-quantum-resilience) | +39 | 1,289 | Python | Other | Post-quantum BTC transaction authorization using P2MR and ML-DSA-65 |
 | 10 | [ajay-labs-7/liquid-sonics-seventh-heaven](https://github.com/ajay-labs-7/liquid-sonics-seventh-heaven) | +38 | 492 | Rust | DeFi | For mixing and mastering engineers, Liquid Sonics Seventh Heaven is the Windows reverb plu… |
 | 11 | [mnemox-ai/tradememory-protocol](https://github.com/mnemox-ai/tradememory-protocol) | +34 | 1,526 | Python | Trading Tools | Decision audit trail + persistent memory for AI trading agents. Outcome-weighted recall, t… |
 | 12 | [alsk1992/CloddsBot](https://github.com/alsk1992/CloddsBot) | +32 | 3,241 | TypeScript | Trading Tools | Open Source AI trading agent that operates autonomously across 1000+ markets - Polymarket,… |
-| 13 | [QuantConnect/Lean](https://github.com/QuantConnect/Lean) | +22 | 23,225 | C# | Trading Tools | Lean Algorithmic Trading Engine by QuantConnect (Python, C#) |
+| 13 | [QuantConnect/Lean](https://github.com/QuantConnect/Lean) | +23 | 23,226 | C# | Trading Tools | Lean Algorithmic Trading Engine by QuantConnect (Python, C#) |
 | 14 | [paperswithbacktest/awesome-systematic-trading](https://github.com/paperswithbacktest/awesome-systematic-trading) | +22 | 16,766 | Python | Trading Tools | A curated list of awesome libraries, packages, strategies, books, blogs, tutorials for sys… |
 | 15 | [vybenetwork/solana-mcp-vybe](https://github.com/vybenetwork/solana-mcp-vybe) | +22 | 3,793 | — | Chain Ecosystems | Public Solana MCP registry metadata for Vybe Solana API |
 | 16 | [blsssdsavip/ai-trading-desk](https://github.com/blsssdsavip/ai-trading-desk) | +21 | 178 | Python | Trading Tools | A full AI trading desk on any model, in one repo: Grok Bots, open-source bots, MCP servers… |
@@ -59,7 +59,7 @@ Tracking open-source momentum across DeFi, wallets, trading tools, and chain eco
 | 18 | [vybenetwork/solana-swap-api](https://github.com/vybenetwork/solana-swap-api) | +20 | 3,678 | JavaScript | Trading Tools | Solana Swap API & Router |
 | 19 | [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) | +15 | 14,741 | Python | Other | The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategi… |
 | 20 | [BYTEX-TRADE/bytex](https://github.com/BYTEX-TRADE/bytex) | +15 | 1,079 | C# | Trading Tools | Event-driven algorithmic trading engine for .NET. Write a strategy once and run it unchang… |
-| 21 | [ccxt/ccxt](https://github.com/ccxt/ccxt) | +12 | 45,416 | Python | Trading Tools | A unified trading API with more than 100 crypto exchanges and prediction markets in JavaSc… |
+| 21 | [ccxt/ccxt](https://github.com/ccxt/ccxt) | +13 | 45,417 | Python | Trading Tools | A unified trading API with more than 100 crypto exchanges and prediction markets in JavaSc… |
 | 22 | [hummingbot/hummingbot](https://github.com/hummingbot/hummingbot) | +11 | 21,929 | Python | Trading Tools | Open source software that helps you create and deploy high-frequency crypto trading bots |
 | 23 | [nekt0/free-trading-apis](https://github.com/nekt0/free-trading-apis) | +11 | 426 | JavaScript | Trading Tools | OpenTape — 42 free trading API endpoints from 12 providers. Track forecasts for 20 crypto … |
 | 24 | [bbfamily/abu](https://github.com/bbfamily/abu) | +10 | 19,488 | Python | Trading Tools | 阿布量化交易系统(股票，期权，期货，比特币，机器学习) 基于python的开源量化交易，量化投资架构 |
@@ -85,10 +85,10 @@ Tracking open-source momentum across DeFi, wallets, trading tools, and chain eco
 | 44 | [georgezouq/awesome-ai-in-finance](https://github.com/georgezouq/awesome-ai-in-finance) | +5 | 6,857 | — | Other | 🔬 A curated list of awesome LLMs & deep learning strategies & tools in financial market. |
 | 45 | [GMWalletApp/epusdt](https://github.com/GMWalletApp/epusdt) | +5 | 4,065 | Go | Chain Ecosystems | 开源优雅的跨平台收款网关 GM Pay(formerly known as EPUSDT) |
 | 46 | [mempool/mempool](https://github.com/mempool/mempool) | +5 | 2,922 | TypeScript | Chain Ecosystems | Explore the full Bitcoin ecosystem with mempool.space, or be your own explorer and self-ho… |
-| 47 | [Lumiwealth/lumibot](https://github.com/Lumiwealth/lumibot) | +5 | 2,367 | Python | Trading Tools | Python trading framework with AI agents that actually place the trade. Backtest, paper and… |
-| 48 | [pashov/skills](https://github.com/pashov/skills) | +5 | 1,371 | JavaScript | Other | Pashov Audit Group Skills |
-| 49 | [alpacahq/alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server) | +5 | 1,244 | Python | Trading Tools | Alpaca’s official MCP Server lets you trade stocks, ETFs, crypto, and options, run data an… |
-| 50 | [ignaciogarcia-dev/walty](https://github.com/ignaciogarcia-dev/walty) | +5 | 347 | TypeScript | Wallet | On-chain crypto payment platform for individuals and businesses. |
+| 47 | [TNT-Likely/PanWatch](https://github.com/TNT-Likely/PanWatch) | +5 | 2,748 | Python | Trading Tools | PanWatch — AI stock monitoring for A-shares, HK & US markets, powered by TradingAgents. Po… |
+| 48 | [Lumiwealth/lumibot](https://github.com/Lumiwealth/lumibot) | +5 | 2,367 | Python | Trading Tools | Python trading framework with AI agents that actually place the trade. Backtest, paper and… |
+| 49 | [pashov/skills](https://github.com/pashov/skills) | +5 | 1,371 | JavaScript | Other | Pashov Audit Group Skills |
+| 50 | [alpacahq/alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server) | +5 | 1,244 | Python | Trading Tools | Alpaca’s official MCP Server lets you trade stocks, ETFs, crypto, and options, run data an… |
 
 ---
 
@@ -98,13 +98,13 @@ The three highest-ranked projects per category in today's Top 50:
 
 ### 💱 DeFi
 
-- [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) · +81 · ★ 77,187
+- [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) · +82 · ★ 77,188
 - [maheshroberts/liquid-sonics-cinematic-rooms](https://github.com/maheshroberts/liquid-sonics-cinematic-rooms) · +44 · ★ 506
 - [ajay-labs-7/liquid-sonics-seventh-heaven](https://github.com/ajay-labs-7/liquid-sonics-seventh-heaven) · +38 · ★ 492
 
 ### 👛 Wallet
 
-- [Felipeellis/gforce-m-tron-pro](https://github.com/Felipeellis/gforce-m-tron-pro) · +56 · ★ 508
+- [Felipeellis/gforce-m-tron-pro](https://github.com/Felipeellis/gforce-m-tron-pro) · +58 · ★ 510
 - [ashokworks99/lunary-llm](https://github.com/ashokworks99/lunary-llm) · +54 · ★ 511
 - [nabilfoster1/anchor-browser](https://github.com/nabilfoster1/anchor-browser) · +45 · ★ 506
 
@@ -112,7 +112,7 @@ The three highest-ranked projects per category in today's Top 50:
 
 - [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade) · +62 · ★ 58,546
 - [krakenfx/kraken-cli](https://github.com/krakenfx/kraken-cli) · +56 · ★ 1,278
-- [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) · +46 · ★ 31,928
+- [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) · +47 · ★ 31,929
 
 ### ⛓️ Chain Ecosystems
 
@@ -124,8 +124,15 @@ The three highest-ranked projects per category in today's Top 50:
 
 ## 📚 Archive
 
-- [2026-12-30 · Daily](archive/2026/12/2026-12-30.md)
-- [2026-12-29 · Daily](archive/2026/12/2026-12-29.md)
+| Latest 7 Daily | Latest 4 Weekly |
+|---|---|
+| [2026-12-30 · Daily](archive/2026/12/2026-12-30.md) | — |
+| [2026-12-29 · Daily](archive/2026/12/2026-12-29.md) | — |
+| — | — |
+| — | — |
+| — | — |
+| — | — |
+| — | — |
 
 - [Full archive (site)](https://store-app-app.github.io/crypto-daily-rank/archive.html)
 
