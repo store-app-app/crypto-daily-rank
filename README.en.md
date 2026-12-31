@@ -35,60 +35,60 @@ Tracking open-source momentum across DeFi, wallets, trading tools, and chain eco
 
 ## 📈 Today's Top 50
 
-> Date: 2026-12-30 (Asia/Shanghai) | Ranked by star growth over the last 24 hours; projects new to the pool show — and rank after growers.
+> Date: 2026-12-31 (Asia/Shanghai) | Ranked by star growth over the last 24 hours; projects new to the pool show — and rank after growers.
 
 | # | Project | Growth | Total Stars | Language | Category | Description |
 | ---: | --- | ---: | ---: | --- | --- | --- |
-| 1 | [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) | +82 | 77,188 | Python | DeFi | Open Data Platform for analysts, quants and AI agents. |
-| 2 | [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade) | +62 | 58,546 | Python | Trading Tools | Free, open source crypto trading bot |
-| 3 | [Felipeellis/gforce-m-tron-pro](https://github.com/Felipeellis/gforce-m-tron-pro) | +58 | 510 | Rust | Wallet | Monitors and tunes PC performance with real-time hardware telemetry and one-click optimiza… |
-| 4 | [krakenfx/kraken-cli](https://github.com/krakenfx/kraken-cli) | +56 | 1,278 | Rust | Trading Tools | Trade crypto, tokenized stocks, forex and futures on Kraken from your terminal or your AI … |
-| 5 | [ashokworks99/lunary-llm](https://github.com/ashokworks99/lunary-llm) | +54 | 511 | Rust | Wallet | Lunary is open-source LLM observability software for developers to trace prompts, monitor … |
-| 6 | [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) | +47 | 31,929 | Python | Trading Tools | A curated list of insanely awesome libraries, packages and resources for Quants (Quantitat… |
-| 7 | [nabilfoster1/anchor-browser](https://github.com/nabilfoster1/anchor-browser) | +45 | 506 | Rust | Wallet | Anchor Browser is a cloud browser that gives AI agents controlled access to web pages for … |
-| 8 | [maheshroberts/liquid-sonics-cinematic-rooms](https://github.com/maheshroberts/liquid-sonics-cinematic-rooms) | +44 | 506 | Rust | DeFi | Liquid Sonics Cinematic Rooms brings the company's surround reverb engine to Windows post-… |
-| 9 | [zhiran233/bitcoin-quantum-resilience](https://github.com/zhiran233/bitcoin-quantum-resilience) | +39 | 1,289 | Python | Other | Post-quantum BTC transaction authorization using P2MR and ML-DSA-65 |
-| 10 | [ajay-labs-7/liquid-sonics-seventh-heaven](https://github.com/ajay-labs-7/liquid-sonics-seventh-heaven) | +38 | 492 | Rust | DeFi | For mixing and mastering engineers, Liquid Sonics Seventh Heaven is the Windows reverb plu… |
-| 11 | [mnemox-ai/tradememory-protocol](https://github.com/mnemox-ai/tradememory-protocol) | +34 | 1,526 | Python | Trading Tools | Decision audit trail + persistent memory for AI trading agents. Outcome-weighted recall, t… |
-| 12 | [alsk1992/CloddsBot](https://github.com/alsk1992/CloddsBot) | +32 | 3,241 | TypeScript | Trading Tools | Open Source AI trading agent that operates autonomously across 1000+ markets - Polymarket,… |
-| 13 | [QuantConnect/Lean](https://github.com/QuantConnect/Lean) | +23 | 23,226 | C# | Trading Tools | Lean Algorithmic Trading Engine by QuantConnect (Python, C#) |
-| 14 | [paperswithbacktest/awesome-systematic-trading](https://github.com/paperswithbacktest/awesome-systematic-trading) | +22 | 16,766 | Python | Trading Tools | A curated list of awesome libraries, packages, strategies, books, blogs, tutorials for sys… |
-| 15 | [vybenetwork/solana-mcp-vybe](https://github.com/vybenetwork/solana-mcp-vybe) | +22 | 3,793 | — | Chain Ecosystems | Public Solana MCP registry metadata for Vybe Solana API |
-| 16 | [blsssdsavip/ai-trading-desk](https://github.com/blsssdsavip/ai-trading-desk) | +21 | 178 | Python | Trading Tools | A full AI trading desk on any model, in one repo: Grok Bots, open-source bots, MCP servers… |
-| 17 | [polakowo/vectorbt](https://github.com/polakowo/vectorbt) | +20 | 10,363 | Python | Trading Tools | The research engine that gives you an unfair advantage. Run thousands of trading ideas bef… |
-| 18 | [vybenetwork/solana-swap-api](https://github.com/vybenetwork/solana-swap-api) | +20 | 3,678 | JavaScript | Trading Tools | Solana Swap API & Router |
-| 19 | [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) | +15 | 14,741 | Python | Other | The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategi… |
-| 20 | [BYTEX-TRADE/bytex](https://github.com/BYTEX-TRADE/bytex) | +15 | 1,079 | C# | Trading Tools | Event-driven algorithmic trading engine for .NET. Write a strategy once and run it unchang… |
-| 21 | [ccxt/ccxt](https://github.com/ccxt/ccxt) | +13 | 45,417 | Python | Trading Tools | A unified trading API with more than 100 crypto exchanges and prediction markets in JavaSc… |
-| 22 | [hummingbot/hummingbot](https://github.com/hummingbot/hummingbot) | +11 | 21,929 | Python | Trading Tools | Open source software that helps you create and deploy high-frequency crypto trading bots |
-| 23 | [nekt0/free-trading-apis](https://github.com/nekt0/free-trading-apis) | +11 | 426 | JavaScript | Trading Tools | OpenTape — 42 free trading API endpoints from 12 providers. Track forecasts for 20 crypto … |
-| 24 | [bbfamily/abu](https://github.com/bbfamily/abu) | +10 | 19,488 | Python | Trading Tools | 阿布量化交易系统(股票，期权，期货，比特币，机器学习) 基于python的开源量化交易，量化投资架构 |
-| 25 | [MinerProxyPro/TCMinerProxy](https://github.com/MinerProxyPro/TCMinerProxy) | +10 | 1,803 | Rust | Chain Ecosystems | TCMinerProxy｜Rust 全新独立架构 Stratum 矿池代理中转工具 / Stratum pool proxy & relay built with Rust，支持算… |
-| 26 | [getumbrel/umbrel](https://github.com/getumbrel/umbrel) | +9 | 12,787 | TypeScript | Chain Ecosystems | An elegant home server OS. Run AI agents, store your files, backup your photos, and do mor… |
-| 27 | [Drakkar-Software/OctoBot](https://github.com/Drakkar-Software/OctoBot) | +8 | 7,092 | Python | Trading Tools | Free open source crypto trading bot to automate AI, Grid, DCA and TradingView strategies o… |
-| 28 | [elizaOS/eliza](https://github.com/elizaOS/eliza) | +7 | 20,026 | TypeScript | Other | Open source agentic operating system |
-| 29 | [wangzhe3224/awesome-systematic-trading](https://github.com/wangzhe3224/awesome-systematic-trading) | +7 | 5,594 | HTML | Trading Tools | A curated list of insanely awesome libraries, packages and resources for systematic tradin… |
-| 30 | [marketcalls/openalgo](https://github.com/marketcalls/openalgo) | +7 | 3,246 | Python | Trading Tools | The Open Source Trading Ecosystem for Everyone. |
-| 31 | [remix-project-org/remix-project](https://github.com/remix-project-org/remix-project) | +7 | 3,140 | TypeScript | Chain Ecosystems | Remix Web3 is a browser-based platform that enables users to build Ethereum contracts with… |
-| 32 | [i2p/i2p.i2p](https://github.com/i2p/i2p.i2p) | +7 | 2,810 | Java | Other | I2P is an anonymizing network, offering a simple layer that identity-sensitive application… |
-| 33 | [lit26/finvizfinance](https://github.com/lit26/finvizfinance) | +7 | 1,864 | Python | Other | Finviz analysis python library. |
-| 34 | [galleonlabs/hypergrok-trading-desk](https://github.com/galleonlabs/hypergrok-trading-desk) | +7 | 800 | Python | Trading Tools | HyperGrok gives an AI agent seven desk roles and 17 skills for Hyperliquid. Research needs… |
-| 35 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | +6 | 92,586 | C++ | Chain Ecosystems | Bitcoin Core integration/staging tree |
-| 36 | [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum) | +6 | 51,531 | Go | Chain Ecosystems | Go implementation of the Ethereum protocol |
-| 37 | [NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx) | +6 | 13,495 | Go | Trading Tools | Your AI trading terminal assistant for US stocks, commodities, forex, and crypto. |
-| 38 | [monero-project/monero](https://github.com/monero-project/monero) | +6 | 11,106 | C++ | Chain Ecosystems | Monero: the secure, private, untraceable cryptocurrency |
-| 39 | [Carm1ne6/quant-strategies](https://github.com/Carm1ne6/quant-strategies) | +6 | 520 | Python | Trading Tools | The quant playbook your AI runs: a GPT-6.3 Astra agent that works the desk alone, 14 strat… |
-| 40 | [swcstudiospace/PumpDesk](https://github.com/swcstudiospace/PumpDesk) | +6 | 355 | Python | DeFi | PumpDesk: the Actuarial Hedging Desk for Memecoin and Cryptocurrency. A self-learning, sel… |
-| 41 | [ctf-wiki/ctf-wiki](https://github.com/ctf-wiki/ctf-wiki) | +5 | 9,862 | Python | Other | Come and join us, we need you! |
-| 42 | [jesse-ai/jesse](https://github.com/jesse-ai/jesse) | +5 | 8,966 | Python | Trading Tools | An advanced trading bot written in Python |
-| 43 | [Mbed-TLS/mbedtls](https://github.com/Mbed-TLS/mbedtls) | +5 | 7,148 | C | Other | An open source, portable, easy to use, readable and flexible TLS library, and reference im… |
-| 44 | [georgezouq/awesome-ai-in-finance](https://github.com/georgezouq/awesome-ai-in-finance) | +5 | 6,857 | — | Other | 🔬 A curated list of awesome LLMs & deep learning strategies & tools in financial market. |
-| 45 | [GMWalletApp/epusdt](https://github.com/GMWalletApp/epusdt) | +5 | 4,065 | Go | Chain Ecosystems | 开源优雅的跨平台收款网关 GM Pay(formerly known as EPUSDT) |
-| 46 | [mempool/mempool](https://github.com/mempool/mempool) | +5 | 2,922 | TypeScript | Chain Ecosystems | Explore the full Bitcoin ecosystem with mempool.space, or be your own explorer and self-ho… |
-| 47 | [TNT-Likely/PanWatch](https://github.com/TNT-Likely/PanWatch) | +5 | 2,748 | Python | Trading Tools | PanWatch — AI stock monitoring for A-shares, HK & US markets, powered by TradingAgents. Po… |
-| 48 | [Lumiwealth/lumibot](https://github.com/Lumiwealth/lumibot) | +5 | 2,367 | Python | Trading Tools | Python trading framework with AI agents that actually place the trade. Backtest, paper and… |
-| 49 | [pashov/skills](https://github.com/pashov/skills) | +5 | 1,371 | JavaScript | Other | Pashov Audit Group Skills |
-| 50 | [alpacahq/alpaca-mcp-server](https://github.com/alpacahq/alpaca-mcp-server) | +5 | 1,244 | Python | Trading Tools | Alpaca’s official MCP Server lets you trade stocks, ETFs, crypto, and options, run data an… |
+| 1 | [nabilfoster1/anchor-browser](https://github.com/nabilfoster1/anchor-browser) | +73 | 579 | Rust | Wallet | Anchor Browser is a cloud browser that gives AI agents controlled access to web pages for … |
+| 2 | [Felipeellis/gforce-m-tron-pro](https://github.com/Felipeellis/gforce-m-tron-pro) | +72 | 582 | Rust | Wallet | Monitors and tunes PC performance with real-time hardware telemetry and one-click optimiza… |
+| 3 | [maheshroberts/liquid-sonics-cinematic-rooms](https://github.com/maheshroberts/liquid-sonics-cinematic-rooms) | +71 | 577 | Rust | DeFi | Liquid Sonics Cinematic Rooms brings the company's surround reverb engine to Windows post-… |
+| 4 | [ajay-labs-7/liquid-sonics-seventh-heaven](https://github.com/ajay-labs-7/liquid-sonics-seventh-heaven) | +71 | 563 | Rust | DeFi | For mixing and mastering engineers, Liquid Sonics Seventh Heaven is the Windows reverb plu… |
+| 5 | [ashokworks99/lunary-llm](https://github.com/ashokworks99/lunary-llm) | +69 | 580 | Rust | Wallet | Lunary is open-source LLM observability software for developers to trace prompts, monitor … |
+| 6 | [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) | +55 | 77,243 | Python | DeFi | Open Data Platform for analysts, quants and AI agents. |
+| 7 | [krakenfx/kraken-cli](https://github.com/krakenfx/kraken-cli) | +38 | 1,316 | Rust | Trading Tools | Trade crypto, tokenized stocks, forex and futures on Kraken from your terminal or your AI … |
+| 8 | [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) | +34 | 31,963 | Python | Trading Tools | A curated list of insanely awesome libraries, packages and resources for Quants (Quantitat… |
+| 9 | [zhiran233/bitcoin-quantum-resilience](https://github.com/zhiran233/bitcoin-quantum-resilience) | +33 | 1,322 | Python | Other | Post-quantum BTC transaction authorization using P2MR and ML-DSA-65 |
+| 10 | [paperswithbacktest/awesome-systematic-trading](https://github.com/paperswithbacktest/awesome-systematic-trading) | +32 | 16,798 | Python | Trading Tools | A curated list of awesome libraries, packages, strategies, books, blogs, tutorials for sys… |
+| 11 | [blsssdsavip/ai-trading-desk](https://github.com/blsssdsavip/ai-trading-desk) | +31 | 209 | Python | Trading Tools | A full AI trading desk on any model, in one repo: Grok Bots, open-source bots, MCP servers… |
+| 12 | [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade) | +29 | 58,575 | Python | Trading Tools | Free, open source crypto trading bot |
+| 13 | [Carm1ne6/quant-strategies](https://github.com/Carm1ne6/quant-strategies) | +20 | 540 | Python | Trading Tools | The quant playbook your AI runs: a GPT-6.3 Astra agent that works the desk alone, 14 strat… |
+| 14 | [ccxt/ccxt](https://github.com/ccxt/ccxt) | +19 | 45,436 | Python | Trading Tools | A unified trading API with more than 100 crypto exchanges and prediction markets in JavaSc… |
+| 15 | [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) | +16 | 14,757 | Python | Other | The most complete open-source, self-hosted Agentic Trading OS—AI research, Python strategi… |
+| 16 | [mnemox-ai/tradememory-protocol](https://github.com/mnemox-ai/tradememory-protocol) | +15 | 1,541 | Python | Trading Tools | Decision audit trail + persistent memory for AI trading agents. Outcome-weighted recall, t… |
+| 17 | [alsk1992/CloddsBot](https://github.com/alsk1992/CloddsBot) | +14 | 3,255 | TypeScript | Trading Tools | Open Source AI trading agent that operates autonomously across 1000+ markets - Polymarket,… |
+| 18 | [polakowo/vectorbt](https://github.com/polakowo/vectorbt) | +12 | 10,375 | Python | Trading Tools | The research engine that gives you an unfair advantage. Run thousands of trading ideas bef… |
+| 19 | [vybenetwork/solana-mcp-vybe](https://github.com/vybenetwork/solana-mcp-vybe) | +12 | 3,805 | — | Chain Ecosystems | Public Solana MCP registry metadata for Vybe Solana API |
+| 20 | [vybenetwork/solana-swap-api](https://github.com/vybenetwork/solana-swap-api) | +12 | 3,690 | JavaScript | Trading Tools | Solana Swap API & Router |
+| 21 | [MinerProxyPro/TCMinerProxy](https://github.com/MinerProxyPro/TCMinerProxy) | +11 | 1,814 | Rust | Chain Ecosystems | TCMinerProxy｜Rust 全新独立架构 Stratum 矿池代理中转工具 / Stratum pool proxy & relay built with Rust，支持算… |
+| 22 | [hummingbot/hummingbot](https://github.com/hummingbot/hummingbot) | +10 | 21,939 | Python | Trading Tools | Open source software that helps you create and deploy high-frequency crypto trading bots |
+| 23 | [swcstudiospace/PumpDesk](https://github.com/swcstudiospace/PumpDesk) | +10 | 365 | Python | DeFi | PumpDesk: the Actuarial Hedging Desk for Memecoin and Cryptocurrency. A self-learning, sel… |
+| 24 | [dmotz/trystero](https://github.com/dmotz/trystero) | +9 | 2,930 | TypeScript | Other | ✨🤝✨ Instant peer-to-peer multiplayer for the web — no server required. |
+| 25 | [bbfamily/abu](https://github.com/bbfamily/abu) | +8 | 19,496 | Python | Trading Tools | 阿布量化交易系统(股票，期权，期货，比特币，机器学习) 基于python的开源量化交易，量化投资架构 |
+| 26 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | +6 | 92,592 | C++ | Chain Ecosystems | Bitcoin Core integration/staging tree |
+| 27 | [QuantConnect/Lean](https://github.com/QuantConnect/Lean) | +6 | 23,232 | C# | Trading Tools | Lean Algorithmic Trading Engine by QuantConnect (Python, C#) |
+| 28 | [capstone-engine/capstone](https://github.com/capstone-engine/capstone) | +6 | 9,317 | C | Chain Ecosystems | Capstone disassembly/disassembler framework for ARM, ARM64 (ARMv8), Alpha, BPF, Ethereum V… |
+| 29 | [georgezouq/awesome-ai-in-finance](https://github.com/georgezouq/awesome-ai-in-finance) | +6 | 6,863 | — | Other | 🔬 A curated list of awesome LLMs & deep learning strategies & tools in financial market. |
+| 30 | [NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx) | +5 | 13,500 | Go | Trading Tools | Your AI trading terminal assistant for US stocks, commodities, forex, and crypto. |
+| 31 | [StockSharp/StockSharp](https://github.com/StockSharp/StockSharp) | +5 | 11,334 | C# | Trading Tools | Algorithmic trading and quantitative trading open source platform to develop trading robot… |
+| 32 | [PrivateBin/PrivateBin](https://github.com/PrivateBin/PrivateBin) | +5 | 8,824 | PHP | Other | A minimalist, open source online pastebin where the server has zero knowledge of pasted da… |
+| 33 | [TNT-Likely/PanWatch](https://github.com/TNT-Likely/PanWatch) | +5 | 2,753 | Python | Trading Tools | PanWatch — AI stock monitoring for A-shares, HK & US markets, powered by TradingAgents. Po… |
+| 34 | [coding-kitties/investing-algorithm-framework](https://github.com/coding-kitties/investing-algorithm-framework) | +5 | 2,323 | Python | Trading Tools | Framework for quantitative trading. Complete framework for development, backtesting, and d… |
+| 35 | [NeverSight/NeverD](https://github.com/NeverSight/NeverD) | +5 | 585 | C++ | Chain Ecosystems | The AI-friendly binary analysis & decompilation engine — 1:1 lift, built on LLVM [WIP] |
+| 36 | [shinthink/blitzstrike](https://github.com/shinthink/blitzstrike) | +5 | 570 | TypeScript | Other | Blitz Strike — a universal MCP security-audit toolbelt. Reconnaissance at speed. Analysis … |
+| 37 | [GMWalletApp/epusdt](https://github.com/GMWalletApp/epusdt) | +4 | 4,069 | Go | Chain Ecosystems | 开源优雅的跨平台收款网关 GM Pay(formerly known as EPUSDT) |
+| 38 | [marketcalls/openalgo](https://github.com/marketcalls/openalgo) | +4 | 3,250 | Python | Trading Tools | The Open Source Trading Ecosystem for Everyone. |
+| 39 | [lit26/finvizfinance](https://github.com/lit26/finvizfinance) | +4 | 1,868 | Python | Other | Finviz analysis python library. |
+| 40 | [BYTEX-TRADE/bytex](https://github.com/BYTEX-TRADE/bytex) | +4 | 1,083 | C# | Trading Tools | Event-driven algorithmic trading engine for .NET. Write a strategy once and run it unchang… |
+| 41 | [CryptoToolsDirectory/Awesome-Crypto-Tools-Directory](https://github.com/CryptoToolsDirectory/Awesome-Crypto-Tools-Directory) | +4 | 129 | — | DeFi | Discover trusted crypto tools and products for traders, investigators & builders, CEX/DEX,… |
+| 42 | [0xArchiveIO/0xarchive-quant](https://github.com/0xArchiveIO/0xarchive-quant) | +4 | 114 | Rust | Trading Tools | Hyperliquid and Lighter backtesting for coding agents. Reverse engineer any trader, test a… |
+| 43 | [ctf-wiki/ctf-wiki](https://github.com/ctf-wiki/ctf-wiki) | +3 | 9,865 | Python | Other | Come and join us, we need you! |
+| 44 | [spesmilo/electrum](https://github.com/spesmilo/electrum) | +3 | 8,738 | Python | Chain Ecosystems | Electrum Bitcoin Wallet |
+| 45 | [btcpayserver/btcpayserver](https://github.com/btcpayserver/btcpayserver) | +3 | 7,996 | C# | Chain Ecosystems | Accept Bitcoin payments. Free, open-source & self-hosted, Bitcoin payment processor. |
+| 46 | [chrisleekr/binance-trading-bot](https://github.com/chrisleekr/binance-trading-bot) | +3 | 5,656 | TypeScript | Trading Tools | Automated Binance trading bot with pluggable strategies, historical backtesting, a live da… |
+| 47 | [bisq-network/bisq](https://github.com/bisq-network/bisq) | +3 | 5,161 | Java | Trading Tools | A decentralized bitcoin exchange network |
+| 48 | [remix-project-org/remix-project](https://github.com/remix-project-org/remix-project) | +3 | 3,143 | TypeScript | Chain Ecosystems | Remix Web3 is a browser-based platform that enables users to build Ethereum contracts with… |
+| 49 | [bmoscon/cryptofeed](https://github.com/bmoscon/cryptofeed) | +3 | 3,132 | Python | Trading Tools | Cryptocurrency Exchange Websocket Data Feed Handler |
+| 50 | [MetaMask/metamask-mobile](https://github.com/MetaMask/metamask-mobile) | +3 | 3,107 | TypeScript | Other | Mobile web browser providing access to websites that use the Ethereum blockchain |
 
 ---
 
@@ -98,27 +98,27 @@ The three highest-ranked projects per category in today's Top 50:
 
 ### 💱 DeFi
 
-- [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) · +82 · ★ 77,188
-- [maheshroberts/liquid-sonics-cinematic-rooms](https://github.com/maheshroberts/liquid-sonics-cinematic-rooms) · +44 · ★ 506
-- [ajay-labs-7/liquid-sonics-seventh-heaven](https://github.com/ajay-labs-7/liquid-sonics-seventh-heaven) · +38 · ★ 492
+- [maheshroberts/liquid-sonics-cinematic-rooms](https://github.com/maheshroberts/liquid-sonics-cinematic-rooms) · +71 · ★ 577
+- [ajay-labs-7/liquid-sonics-seventh-heaven](https://github.com/ajay-labs-7/liquid-sonics-seventh-heaven) · +71 · ★ 563
+- [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) · +55 · ★ 77,243
 
 ### 👛 Wallet
 
-- [Felipeellis/gforce-m-tron-pro](https://github.com/Felipeellis/gforce-m-tron-pro) · +58 · ★ 510
-- [ashokworks99/lunary-llm](https://github.com/ashokworks99/lunary-llm) · +54 · ★ 511
-- [nabilfoster1/anchor-browser](https://github.com/nabilfoster1/anchor-browser) · +45 · ★ 506
+- [nabilfoster1/anchor-browser](https://github.com/nabilfoster1/anchor-browser) · +73 · ★ 579
+- [Felipeellis/gforce-m-tron-pro](https://github.com/Felipeellis/gforce-m-tron-pro) · +72 · ★ 582
+- [ashokworks99/lunary-llm](https://github.com/ashokworks99/lunary-llm) · +69 · ★ 580
 
 ### 📊 Trading Tools
 
-- [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade) · +62 · ★ 58,546
-- [krakenfx/kraken-cli](https://github.com/krakenfx/kraken-cli) · +56 · ★ 1,278
-- [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) · +47 · ★ 31,929
+- [krakenfx/kraken-cli](https://github.com/krakenfx/kraken-cli) · +38 · ★ 1,316
+- [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) · +34 · ★ 31,963
+- [paperswithbacktest/awesome-systematic-trading](https://github.com/paperswithbacktest/awesome-systematic-trading) · +32 · ★ 16,798
 
 ### ⛓️ Chain Ecosystems
 
-- [vybenetwork/solana-mcp-vybe](https://github.com/vybenetwork/solana-mcp-vybe) · +22 · ★ 3,793
-- [MinerProxyPro/TCMinerProxy](https://github.com/MinerProxyPro/TCMinerProxy) · +10 · ★ 1,803
-- [getumbrel/umbrel](https://github.com/getumbrel/umbrel) · +9 · ★ 12,787
+- [vybenetwork/solana-mcp-vybe](https://github.com/vybenetwork/solana-mcp-vybe) · +12 · ★ 3,805
+- [MinerProxyPro/TCMinerProxy](https://github.com/MinerProxyPro/TCMinerProxy) · +11 · ★ 1,814
+- [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) · +6 · ★ 92,592
 
 ---
 
@@ -126,9 +126,9 @@ The three highest-ranked projects per category in today's Top 50:
 
 | Latest 7 Daily | Latest 4 Weekly |
 |---|---|
+| [2026-12-31 · Daily](archive/2026/12/2026-12-31.md) | — |
 | [2026-12-30 · Daily](archive/2026/12/2026-12-30.md) | — |
 | [2026-12-29 · Daily](archive/2026/12/2026-12-29.md) | — |
-| — | — |
 | — | — |
 | — | — |
 | — | — |
