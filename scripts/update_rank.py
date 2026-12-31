@@ -445,6 +445,7 @@ def render_readme(ranked, today, seed_mode, growth_days, lang, desc_map,
 
 每天北京时间 08:00 更新 · 觉得有用请点个 ⭐ Star 支持<br>
 新手先看[加密货币入门指南]({GUIDE_URL})，从注册、KYC 到第一笔交易一页走完。
+行情与链上工具看 [usdtbi.com 工具大全](https://www.usdtbi.com/?utm_source=github&utm_medium=readme&utm_campaign=crypto-daily-rank)
 
 **[🌐 在线榜单]({SITE_URL}) · [📚 历史归档]({SITE_URL}archive.html) · [📡 RSS 订阅]({SITE_URL}feed.xml) · [🌐 English](README.en.md)**
 
@@ -567,6 +568,7 @@ New to crypto? Start with the [Crypto Beginners Guide]({GUIDE_URL}) — sign-up,
 
 Updated daily at 08:00 (UTC+8) · Leave a ⭐ Star if you find it useful<br>
 New to crypto? Start with the [Crypto Beginners Guide]({GUIDE_URL}) — sign-up, KYC, and your first trade on one page.
+Explore market data and on-chain tools at [usdtbi.com](https://www.usdtbi.com/?utm_source=github&utm_medium=readme&utm_campaign=crypto-daily-rank-en).
 
 **[🌐 Live Rank]({SITE_URL}) · [📚 Archive]({SITE_URL}archive.html) · [📡 RSS Feed]({SITE_URL}feed.xml) · [🌐 简体中文](README.md)**
 
@@ -739,6 +741,7 @@ def render_index(ranked, today, seed_mode, growth_days, desc_map):
 {''.join(rows)}
 <footer>
 <p>新手先看<a href="{GUIDE_URL}">加密货币入门指南</a>，从注册、KYC 到第一笔交易一页走完。</p>
+<p>行情与链上工具看 <a href="https://www.usdtbi.com/?utm_source=github&utm_medium=readme&utm_campaign=crypto-daily-rank">usdtbi.com 工具大全</a>。</p>
 <p><a href="archive.html">历史归档</a> · <a href="{REPO_URL}">GitHub 仓库</a> · 本榜只反映 Star 变化，不构成投资建议。</p>
 </footer>
 </div>
