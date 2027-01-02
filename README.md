@@ -35,62 +35,60 @@
 
 ## 📈 今日 Top 50
 
-> 更新日期：2027-01-01（北京时间）｜ 按最近 24 小时 Star 涨幅排序；昨日不在候选池的项目涨幅显示 —，排在有涨幅项目之后。
+> 更新日期：2027-01-02（北京时间）｜ 按最近 24 小时 Star 涨幅排序；昨日不在候选池的项目涨幅显示 —，排在有涨幅项目之后。
 
 | 名次 | 项目 | 今日涨幅 | 总 Star | 语言 | 分类 | 描述 |
 | ---: | --- | ---: | ---: | --- | --- | --- |
-| 1 | [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) | +39 | 77,286 | Python | DeFi | 面向分析师、量化分析师和人工智能代理的开放数据平台。 |
-| 2 | [krakenfx/kraken-cli](https://github.com/krakenfx/kraken-cli) | +33 | 1,349 | Rust | 交易工具 | 从您的终端或人工智能代理在 Kraken 上交易加密货币、代币化股票、外汇和期货。内置 MCP 服务器，用于 Claude、Codex 和 Cursor、JSON 输出以及实时价格… |
-| 3 | [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) | +31 | 31,994 | Python | 交易工具 | 为 Quants（定量金融）提供的超棒库、软件包和资源的精选列表 |
-| 4 | [Carm1ne6/quant-strategies](https://github.com/Carm1ne6/quant-strategies) | +23 | 567 | Python | 交易工具 | 您的 AI 运行的量化手册：仅在柜台工作的 GPT-6.3 Astra 代理、AQR、Bridgewater 和 WorldQuant 发布的 14 种策略、SEC 13F 和 C… |
-| 5 | [dmotz/trystero](https://github.com/dmotz/trystero) | +22 | 2,954 | TypeScript | 其他 | ✨🤝✨ 即时网络点对点多人游戏 — 无需服务器。 |
-| 6 | [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade) | +21 | 58,600 | Python | 交易工具 | 免费、开源的加密货币交易机器人 |
-| 7 | [QuantConnect/Lean](https://github.com/QuantConnect/Lean) | +18 | 23,253 | C# | 交易工具 | QuantConnect 精益算法交易引擎（Python、C#） |
-| 8 | [paperswithbacktest/awesome-systematic-trading](https://github.com/paperswithbacktest/awesome-systematic-trading) | +16 | 16,815 | Python | 交易工具 | 系统交易的精彩库、软件包、策略、书籍、博客、教程的精选列表。 |
-| 9 | [ccxt/ccxt](https://github.com/ccxt/ccxt) | +15 | 45,452 | Python | 交易工具 | 统一的交易 API，包含 JavaScript / TypeScript / Python / C# / PHP / Go / Java / Rust 中的 100 多个加密货币交… |
-| 10 | [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) | +15 | 14,775 | Python | 其他 | 最完整的开源、自托管 Agentic 交易操作系统 — 人工智能研究、Python 策略、因子发现、回溯测试、优化、纸质/实时多资产执行、风险控制、监控、MCP 和多租户 SaaS… |
-| 11 | [polakowo/vectorbt](https://github.com/polakowo/vectorbt) | +13 | 10,391 | Python | 交易工具 | 为您提供不公平优势的研究引擎。在其他人完成一项交易之前就运行数千个交易想法。 |
-| 12 | [blsssdsavip/ai-trading-desk](https://github.com/blsssdsavip/ai-trading-desk) | +13 | 224 | Python | 交易工具 | 任何模型的完整人工智能交易台，在一个存储库中：Grok Bots、开源机器人、MCP 服务器、技能、桌面提示和风险清单。 |
-| 13 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | +10 | 92,603 | C++ | 公链生态 | 比特币核心集成/暂存树 |
-| 14 | [zhiran233/bitcoin-quantum-resilience](https://github.com/zhiran233/bitcoin-quantum-resilience) | +10 | 1,337 | Python | 其他 | 使用 P2MR 和 ML-DSA-65 进行后量子 BTC 交易授权 |
-| 15 | [BYTEX-TRADE/bytex](https://github.com/BYTEX-TRADE/bytex) | +10 | 1,093 | C# | 交易工具 | .NET 的事件驱动算法交易引擎。编写一次策略，然后在回测、纸面和实时交易中不变地运行它，具有确定性，具有定点货币和适用于 Binance、Bybit、OKX、Kraken、Bit… |
-| 16 | [hummingbot/hummingbot](https://github.com/hummingbot/hummingbot) | +9 | 21,948 | Python | 交易工具 | 开源软件可帮助您创建和部署高频加密货币交易机器人 |
-| 17 | [Felipeellis/gforce-m-tron-pro](https://github.com/Felipeellis/gforce-m-tron-pro) | +9 | 595 | Rust | 钱包 | 通过 Windows 桌面应用程序 Gforce M Tron Pro 中的实时硬件遥测和一键优化来监控和调整 PC 性能。 |
-| 18 | [ajay-labs-7/liquid-sonics-seventh-heaven](https://github.com/ajay-labs-7/liquid-sonics-seventh-heaven) | +9 | 572 | Rust | DeFi | 对于混音和母带工程师来说，Liquid Sonics Seventh Heaven 是一款 Windows 混响插件，可以模拟经典的工作室大厅和板。 |
-| 19 | [bbfamily/abu](https://github.com/bbfamily/abu) | +8 | 19,505 | Python | 交易工具 | 阿布量化交易系统(股票，期权，期货，比特币，机器学习) 基于python的开源量化交易，量化投资架构 |
-| 20 | [vybenetwork/solana-mcp-vybe](https://github.com/vybenetwork/solana-mcp-vybe) | +8 | 3,816 | — | 公链生态 | Vybe Solana API 的公共 Solana MCP 注册表元数据 |
-| 21 | [vybenetwork/solana-swap-api](https://github.com/vybenetwork/solana-swap-api) | +8 | 3,701 | JavaScript | 交易工具 | Solana 交换 API 和路由器 |
-| 22 | [alsk1992/CloddsBot](https://github.com/alsk1992/CloddsBot) | +8 | 3,264 | TypeScript | 交易工具 | 开源人工智能交易代理，在 1000 多个市场中自主运营 - Polymarket、Kalshi、Binance、Hyperliquid、Solana DEX、5 个 EVM 链。扫… |
-| 23 | [marketcalls/openalgo](https://github.com/marketcalls/openalgo) | +8 | 3,259 | Python | 交易工具 | 适合所有人的开源交易生态系统。 |
-| 24 | [MinerProxyPro/TCMinerProxy](https://github.com/MinerProxyPro/TCMinerProxy) | +8 | 1,823 | Rust | 公链生态 | TCMinerProxy｜Rust 全新独立架构 Stratum 矿池代理中转工具 / Stratum pool proxy & relay built with Rust，支持算… |
-| 25 | [nabilfoster1/anchor-browser](https://github.com/nabilfoster1/anchor-browser) | +8 | 589 | Rust | 钱包 | Anchor Browser 是一款云浏览器，可让 AI 代理对网页进行受控访问，以实现自动浏览和数据任务。 |
-| 26 | [mnemox-ai/tradememory-protocol](https://github.com/mnemox-ai/tradememory-protocol) | +7 | 1,549 | Python | 交易工具 | 人工智能交易代理的决策审计跟踪+持久内存。结果加权召回、具有 RFC 3161 锚定功能的防篡改 SHA-256 链、20 个 MCP 工具。 |
-| 27 | [maheshroberts/liquid-sonics-cinematic-rooms](https://github.com/maheshroberts/liquid-sonics-cinematic-rooms) | +7 | 586 | Rust | DeFi | Liquid Sonics Cinematic Rooms 将公司的环绕混响引擎引入 Windows 后期制作套件，具有高达 7.1.6 通道布局和每个扬声器的房间控制。 |
-| 28 | [shinthink/blitzstrike](https://github.com/shinthink/blitzstrike) | +7 | 577 | TypeScript | 其他 | Blitz Strike — 通用 MCP 安全审计工具带。高速侦察。深入分析。报告前验证。 |
-| 29 | [NoFxAiOS/nofx](https://github.com/NoFxAiOS/nofx) | +6 | 13,507 | Go | 交易工具 | 您的美股、大宗商品、外汇、加密货币人工智能交易终端助手。 |
-| 30 | [georgezouq/awesome-ai-in-finance](https://github.com/georgezouq/awesome-ai-in-finance) | +6 | 6,870 | — | 其他 | 🔬 金融市场中出色的法学硕士以及深度学习策略和工具的精选列表。 |
-| 31 | [ashokworks99/lunary-llm](https://github.com/ashokworks99/lunary-llm) | +6 | 587 | Rust | 钱包 | Lunary 是开源 LLM 可观察性软件，供开发人员跟踪提示、监控使用情况并评估生产中的模型响应。 |
-| 32 | [cryptomator/cryptomator](https://github.com/cryptomator/cryptomator) | +5 | 16,802 | Java | 其他 | Cryptomator for Windows, macOS, and Linux: Secure client-side encryption for your cloud st… |
-| 33 | [StockSharp/StockSharp](https://github.com/StockSharp/StockSharp) | +5 | 11,339 | C# | 交易工具 | 用于开发交易机器人（股票市场、外汇、加密货币、比特币和期权）的算法交易和量化交易开源平台。 |
-| 34 | [internet-court/internet-court-skill](https://github.com/internet-court/internet-court-skill) | +5 | 7,402 | TypeScript | 其他 | 代理间商务的信任层 — 自然语言指令、ERC-7710 委托权限、x402 支付、托管和争议解决，作为一个开放的、包罗万象的代理技能/克劳德代码插件。 |
-| 35 | [nekt0/free-trading-apis](https://github.com/nekt0/free-trading-apis) | +5 | 433 | JavaScript | 交易工具 | OpenTape — 来自 12 个提供商的 42 个免费交易 API 端点。跟踪 20 个加密货币市场的预测，回测六种可调整风险的现货策略，并使用 MCP 导出机器人提示。 |
-| 36 | [Drakkar-Software/OctoBot](https://github.com/Drakkar-Software/OctoBot) | +4 | 7,098 | Python | 交易工具 | 免费的开源加密货币交易机器人，可通过简单的界面在 Binance、Hyperliquid 和超过 15 个交易所上实现 AI、Grid、DCA 和 TradingView 策略的自… |
-| 37 | [rebase-network/who-is-hiring](https://github.com/rebase-network/who-is-hiring) | +4 | 1,962 | HTML | 公链生态 | 这个仓库是由 Rebase 社区创建的，为区块链行业以及其他各行各业的企业和团队提供招聘信息披露机会，所有招聘信息都将在 Rebase 社区的所有媒体上进行发表。这都是免费的！ |
-| 38 | [lit26/finvizfinance](https://github.com/lit26/finvizfinance) | +4 | 1,872 | Python | 其他 | Finviz 分析 python 库。 |
-| 39 | [NeverSight/NeverD](https://github.com/NeverSight/NeverD) | +4 | 590 | C++ | 公链生态 | AI 友好的二进制分析和反编译引擎 — 1:1 提升，基于 LLVM [WIP] |
-| 40 | [getumbrel/umbrel](https://github.com/getumbrel/umbrel) | +3 | 12,789 | TypeScript | 公链生态 | 优雅的家庭服务器操作系统。使用 Umbrel App Store 中的 400 多个应用程序运行 AI 代理、存储文件、备份照片以及执行更多操作。 |
-| 41 | [foundry-rs/foundry](https://github.com/foundry-rs/foundry) | +3 | 10,834 | Rust | 公链生态 | Foundry is a blazing fast, portable and modular toolkit for Ethereum application developme… |
-| 42 | [NethermindEth/nethermind](https://github.com/NethermindEth/nethermind) | +3 | 1,639 | C# | 公链生态 | A robust, high-performance execution client for Ethereum node operators. |
-| 43 | [MetaMask/metamask-extension](https://github.com/MetaMask/metamask-extension) | +2 | 13,314 | TypeScript | 公链生态 | :globe_with_meridians: :electric_plug: The MetaMask browser extension enables browsing Eth… |
-| 44 | [OffcierCia/DeFi-Developer-Road-Map](https://github.com/OffcierCia/DeFi-Developer-Road-Map) | +2 | 10,917 | Python | DeFi | DeFi Developer roadmap is a curated Developer handbook which includes a list of the best t… |
-| 45 | [sammchardy/python-binance](https://github.com/sammchardy/python-binance) | +2 | 7,242 | Python | 其他 | Binance Exchange API python implementation for automated trading |
-| 46 | [SunWeb3Sec/DeFiHackLabs](https://github.com/SunWeb3Sec/DeFiHackLabs) | +2 | 6,909 | Solidity | DeFi | Reproduce DeFi hacked incidents using Foundry. |
-| 47 | [charliedream1/ai_quant_trade](https://github.com/charliedream1/ai_quant_trade) | +2 | 6,869 | Python | 交易工具 | Stock AI Trader: 1-stop platform for learning, sim & live trading. Covers: stock basics, s… |
-| 48 | [Superalgos/Superalgos](https://github.com/Superalgos/Superalgos) | +2 | 5,887 | JavaScript | 交易工具 | Free, open-source crypto trading bot, automated bitcoin / cryptocurrency trading software,… |
-| 49 | [freqtrade/freqtrade-strategies](https://github.com/freqtrade/freqtrade-strategies) | +2 | 5,763 | Python | 交易工具 | Free trading strategies for Freqtrade bot |
-| 50 | [chrisleekr/binance-trading-bot](https://github.com/chrisleekr/binance-trading-bot) | +2 | 5,658 | TypeScript | 交易工具 | 自动化币安交易机器人，具有可插入策略、历史回溯测试、实时仪表板，并通过 MCP 连接人工智能代理 |
-
-> 部分项目描述暂未翻译，保留英文原文。
+| 1 | [ajay-labs-7/liquid-sonics-seventh-heaven](https://github.com/ajay-labs-7/liquid-sonics-seventh-heaven) | +100 | 672 | Rust | DeFi | 对于混音和母带工程师来说，Liquid Sonics Seventh Heaven 是一款 Windows 混响插件，可以模拟经典的工作室大厅和板。 |
+| 2 | [maheshroberts/liquid-sonics-cinematic-rooms](https://github.com/maheshroberts/liquid-sonics-cinematic-rooms) | +96 | 682 | Rust | DeFi | Liquid Sonics Cinematic Rooms 将公司的环绕混响引擎引入 Windows 后期制作套件，具有高达 7.1.6 通道布局和每个扬声器的房间控制。 |
+| 3 | [ashokworks99/lunary-llm](https://github.com/ashokworks99/lunary-llm) | +95 | 682 | Rust | 钱包 | Lunary 是开源 LLM 可观察性软件，供开发人员跟踪提示、监控使用情况并评估生产中的模型响应。 |
+| 4 | [nabilfoster1/anchor-browser](https://github.com/nabilfoster1/anchor-browser) | +94 | 683 | Rust | 钱包 | Anchor Browser 是一款云浏览器，可让 AI 代理对网页进行受控访问，以实现自动浏览和数据任务。 |
+| 5 | [Felipeellis/gforce-m-tron-pro](https://github.com/Felipeellis/gforce-m-tron-pro) | +89 | 684 | Rust | 钱包 | 通过 Windows 桌面应用程序 Gforce M Tron Pro 中的实时硬件遥测和一键优化来监控和调整 PC 性能。 |
+| 6 | [paperswithbacktest/awesome-systematic-trading](https://github.com/paperswithbacktest/awesome-systematic-trading) | +60 | 16,875 | Python | 交易工具 | 系统交易的精彩库、软件包、策略、书籍、博客、教程的精选列表。 |
+| 7 | [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) | +58 | 77,344 | Python | DeFi | 面向分析师、量化分析师和人工智能代理的开放数据平台。 |
+| 8 | [krakenfx/kraken-cli](https://github.com/krakenfx/kraken-cli) | +44 | 1,393 | Rust | 交易工具 | 从您的终端或人工智能代理在 Kraken 上交易加密货币、代币化股票、外汇和期货。内置 MCP 服务器，用于 Claude、Codex 和 Cursor、JSON 输出以及实时价格… |
+| 9 | [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade) | +33 | 58,633 | Python | 交易工具 | 免费、开源的加密货币交易机器人 |
+| 10 | [blsssdsavip/ai-trading-desk](https://github.com/blsssdsavip/ai-trading-desk) | +23 | 247 | Python | 交易工具 | 任何模型的完整人工智能交易台，在一个存储库中：Grok Bots、开源机器人、MCP 服务器、技能、桌面提示和风险清单。 |
+| 11 | [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) | +22 | 32,016 | Python | 交易工具 | 为 Quants（定量金融）提供的超棒库、软件包和资源的精选列表 |
+| 12 | [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) | +21 | 14,796 | Python | 其他 | 最完整的开源、自托管 Agentic 交易操作系统 — 人工智能研究、Python 策略、因子发现、回溯测试、优化、纸质/实时多资产执行、风险控制、监控、MCP 和多租户 SaaS… |
+| 13 | [dmotz/trystero](https://github.com/dmotz/trystero) | +19 | 2,973 | TypeScript | 其他 | ✨🤝✨ 即时网络点对点多人游戏 — 无需服务器。 |
+| 14 | [QuantConnect/Lean](https://github.com/QuantConnect/Lean) | +17 | 23,270 | C# | 交易工具 | QuantConnect 精益算法交易引擎（Python、C#） |
+| 15 | [ccxt/ccxt](https://github.com/ccxt/ccxt) | +15 | 45,467 | Python | 交易工具 | 统一的交易 API，包含 JavaScript / TypeScript / Python / C# / PHP / Go / Java / Rust 中的 100 多个加密货币交… |
+| 16 | [MinerProxyPro/TCMinerProxy](https://github.com/MinerProxyPro/TCMinerProxy) | +13 | 1,836 | Rust | 公链生态 | TCMinerProxy｜Rust 全新独立架构 Stratum 矿池代理中转工具 / Stratum pool proxy & relay built with Rust，支持算… |
+| 17 | [Carm1ne6/quant-strategies](https://github.com/Carm1ne6/quant-strategies) | +13 | 580 | Python | 交易工具 | 您的 AI 运行的量化手册：仅在柜台工作的 GPT-6.3 Astra 代理、AQR、Bridgewater 和 WorldQuant 发布的 14 种策略、SEC 13F 和 C… |
+| 18 | [BYTEX-TRADE/bytex](https://github.com/BYTEX-TRADE/bytex) | +11 | 1,104 | C# | 交易工具 | .NET 的事件驱动算法交易引擎。编写一次策略，然后在回测、纸面和实时交易中不变地运行它，具有确定性，具有定点货币和适用于 Binance、Bybit、OKX、Kraken、Bit… |
+| 19 | [polakowo/vectorbt](https://github.com/polakowo/vectorbt) | +9 | 10,400 | Python | 交易工具 | 为您提供不公平优势的研究引擎。在其他人完成一项交易之前就运行数千个交易想法。 |
+| 20 | [cryptomator/cryptomator](https://github.com/cryptomator/cryptomator) | +8 | 16,810 | Java | 其他 | 适用于 Windows、macOS 和 Linux 的 Cryptomator：为您的云存储提供安全的客户端加密，确保隐私和对数据的控制。 |
+| 21 | [getumbrel/umbrel](https://github.com/getumbrel/umbrel) | +7 | 12,796 | TypeScript | 公链生态 | 优雅的家庭服务器操作系统。使用 Umbrel App Store 中的 400 多个应用程序运行 AI 代理、存储文件、备份照片以及执行更多操作。 |
+| 22 | [StockSharp/StockSharp](https://github.com/StockSharp/StockSharp) | +7 | 11,346 | C# | 交易工具 | 用于开发交易机器人（股票市场、外汇、加密货币、比特币和期权）的算法交易和量化交易开源平台。 |
+| 23 | [lit26/finvizfinance](https://github.com/lit26/finvizfinance) | +7 | 1,879 | Python | 其他 | Finviz 分析 python 库。 |
+| 24 | [alexandercerutti/passkit-generator](https://github.com/alexandercerutti/passkit-generator) | +7 | 1,292 | TypeScript | 钱包 | 在 Node.js 中生成自定义 Apple 钱包通行证的最简单方法 |
+| 25 | [hummingbot/hummingbot](https://github.com/hummingbot/hummingbot) | +6 | 21,954 | Python | 交易工具 | 开源软件可帮助您创建和部署高频加密货币交易机器人 |
+| 26 | [vybenetwork/solana-mcp-vybe](https://github.com/vybenetwork/solana-mcp-vybe) | +5 | 3,821 | — | 公链生态 | Vybe Solana API 的公共 Solana MCP 注册表元数据 |
+| 27 | [TNT-Likely/PanWatch](https://github.com/TNT-Likely/PanWatch) | +5 | 2,759 | Python | 交易工具 | PanWatch — AI stock monitoring for A-shares, HK & US markets, powered by TradingAgents. Po… |
+| 28 | [bbfamily/abu](https://github.com/bbfamily/abu) | +4 | 19,509 | Python | 交易工具 | 阿布量化交易系统(股票，期权，期货，比特币，机器学习) 基于python的开源量化交易，量化投资架构 |
+| 29 | [georgezouq/awesome-ai-in-finance](https://github.com/georgezouq/awesome-ai-in-finance) | +4 | 6,874 | — | 其他 | 🔬 金融市场中出色的法学硕士以及深度学习策略和工具的精选列表。 |
+| 30 | [wangzhe3224/awesome-systematic-trading](https://github.com/wangzhe3224/awesome-systematic-trading) | +4 | 5,603 | HTML | 交易工具 | A curated list of insanely awesome libraries, packages and resources for systematic tradin… |
+| 31 | [atilaahmettaner/tradingmcp](https://github.com/atilaahmettaner/tradingmcp) | +4 | 5,442 | Python | 其他 | 用于人工智能助手中的市场分析的 MCP 服务器：股票、加密货币、外汇和金属的报价、期权、智能货币分析、回溯测试和新闻情绪。 13 个工具。免费自托管，或使用托管版本 Trading… |
+| 32 | [gmh5225/awesome-game-security](https://github.com/gmh5225/awesome-game-security) | +4 | 3,875 | Python | 公链生态 | 很棒的游戏安全【欢迎PR】 |
+| 33 | [vybenetwork/solana-swap-api](https://github.com/vybenetwork/solana-swap-api) | +4 | 3,705 | JavaScript | 交易工具 | Solana 交换 API 和路由器 |
+| 34 | [alsk1992/CloddsBot](https://github.com/alsk1992/CloddsBot) | +4 | 3,268 | TypeScript | 交易工具 | 开源人工智能交易代理，在 1000 多个市场中自主运营 - Polymarket、Kalshi、Binance、Hyperliquid、Solana DEX、5 个 EVM 链。扫… |
+| 35 | [shinthink/blitzstrike](https://github.com/shinthink/blitzstrike) | +4 | 581 | TypeScript | 其他 | Blitz Strike — 通用 MCP 安全审计工具带。高速侦察。深入分析。报告前验证。 |
+| 36 | [ignaciogarcia-dev/walty](https://github.com/ignaciogarcia-dev/walty) | +4 | 353 | TypeScript | 钱包 | 面向个人和企业的链上加密支付平台。 |
+| 37 | [CryptoToolsDirectory/Awesome-Crypto-Tools-Directory](https://github.com/CryptoToolsDirectory/Awesome-Crypto-Tools-Directory) | +4 | 135 | — | DeFi | 为交易者、调查人员和构建者、CEX/DEX、DeFi、钱包、探索者、OSINT、诈骗检测器、AML/KYT、API 和学习链接发现值得信赖的加密工具和产品。排名、分类。 |
+| 38 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | +3 | 92,606 | C++ | 公链生态 | 比特币核心集成/暂存树 |
+| 39 | [charliedream1/ai_quant_trade](https://github.com/charliedream1/ai_quant_trade) | +3 | 6,872 | Python | 交易工具 | Stock AI Trader: 1-stop platform for learning, sim & live trading. Covers: stock basics, s… |
+| 40 | [blockscout/blockscout](https://github.com/blockscout/blockscout) | +3 | 4,812 | Elixir | 公链生态 | 基于以太坊网络的区块链浏览器以及用于检查和分析基于 EVM 的区块链的工具。 |
+| 41 | [alpacahq/alpaca-py](https://github.com/alpacahq/alpaca-py) | +3 | 1,665 | Python | 交易工具 | Alpaca API 的官方 Python SDK |
+| 42 | [mywallet-io/mywallet](https://github.com/mywallet-io/mywallet) | +3 | 870 | TypeScript | 钱包 | 您会真正喜欢的加密钱包。 |
+| 43 | [galleonlabs/hypergrok-trading-desk](https://github.com/galleonlabs/hypergrok-trading-desk) | +3 | 806 | Python | 交易工具 | HyperGrok 为 AI 代理提供了 7 个桌面角色和 17 种 Hyperliquid 技能。研究不需要钥匙。默认情况下执行需要钱包和批准。 |
+| 44 | [elizaOS/eliza](https://github.com/elizaOS/eliza) | +2 | 20,030 | TypeScript | 其他 | 开源代理操作系统 |
+| 45 | [jedisct1/libsodium](https://github.com/jedisct1/libsodium) | +2 | 14,146 | C | 其他 | 一个现代、可移植、易于使用的加密库。 |
+| 46 | [monero-project/monero](https://github.com/monero-project/monero) | +2 | 11,110 | C++ | 公链生态 | Monero：安全、私密、不可追踪的加密货币 |
+| 47 | [foundry-rs/foundry](https://github.com/foundry-rs/foundry) | +2 | 10,836 | Rust | 公链生态 | Foundry 是一个使用 Rust 编写的用于以太坊应用程序开发的速度极快、可移植且模块化的工具包。 |
+| 48 | [xmrig/xmrig](https://github.com/xmrig/xmrig) | +2 | 10,281 | C | 其他 | RandomX、KawPow、CryptoNight 和 GhostRider 统一 CPU/GPU 矿工和 RandomX 基准测试 |
+| 49 | [jesse-ai/jesse](https://github.com/jesse-ai/jesse) | +2 | 8,971 | Python | 交易工具 | 用 Python 编写的高级交易机器人 |
+| 50 | [Drakkar-Software/OctoBot](https://github.com/Drakkar-Software/OctoBot) | +2 | 7,100 | Python | 交易工具 | 免费的开源加密货币交易机器人，可通过简单的界面在 Binance、Hyperliquid 和超过 15 个交易所上实现 AI、Grid、DCA 和 TradingView 策略的自… |
 
 ---
 
@@ -100,27 +98,27 @@
 
 ### 💱 DeFi
 
-- [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) · +39 · ★ 77,286
-- [ajay-labs-7/liquid-sonics-seventh-heaven](https://github.com/ajay-labs-7/liquid-sonics-seventh-heaven) · +9 · ★ 572
-- [maheshroberts/liquid-sonics-cinematic-rooms](https://github.com/maheshroberts/liquid-sonics-cinematic-rooms) · +7 · ★ 586
+- [ajay-labs-7/liquid-sonics-seventh-heaven](https://github.com/ajay-labs-7/liquid-sonics-seventh-heaven) · +100 · ★ 672
+- [maheshroberts/liquid-sonics-cinematic-rooms](https://github.com/maheshroberts/liquid-sonics-cinematic-rooms) · +96 · ★ 682
+- [openbq-org/OpenBB](https://github.com/openbq-org/OpenBB) · +58 · ★ 77,344
 
 ### 👛 钱包
 
-- [Felipeellis/gforce-m-tron-pro](https://github.com/Felipeellis/gforce-m-tron-pro) · +9 · ★ 595
-- [nabilfoster1/anchor-browser](https://github.com/nabilfoster1/anchor-browser) · +8 · ★ 589
-- [ashokworks99/lunary-llm](https://github.com/ashokworks99/lunary-llm) · +6 · ★ 587
+- [ashokworks99/lunary-llm](https://github.com/ashokworks99/lunary-llm) · +95 · ★ 682
+- [nabilfoster1/anchor-browser](https://github.com/nabilfoster1/anchor-browser) · +94 · ★ 683
+- [Felipeellis/gforce-m-tron-pro](https://github.com/Felipeellis/gforce-m-tron-pro) · +89 · ★ 684
 
 ### 📊 交易工具
 
-- [krakenfx/kraken-cli](https://github.com/krakenfx/kraken-cli) · +33 · ★ 1,349
-- [wilsonfreitas/awesome-quant](https://github.com/wilsonfreitas/awesome-quant) · +31 · ★ 31,994
-- [Carm1ne6/quant-strategies](https://github.com/Carm1ne6/quant-strategies) · +23 · ★ 567
+- [paperswithbacktest/awesome-systematic-trading](https://github.com/paperswithbacktest/awesome-systematic-trading) · +60 · ★ 16,875
+- [krakenfx/kraken-cli](https://github.com/krakenfx/kraken-cli) · +44 · ★ 1,393
+- [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade) · +33 · ★ 58,633
 
 ### ⛓️ 公链生态
 
-- [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) · +10 · ★ 92,603
-- [vybenetwork/solana-mcp-vybe](https://github.com/vybenetwork/solana-mcp-vybe) · +8 · ★ 3,816
-- [MinerProxyPro/TCMinerProxy](https://github.com/MinerProxyPro/TCMinerProxy) · +8 · ★ 1,823
+- [MinerProxyPro/TCMinerProxy](https://github.com/MinerProxyPro/TCMinerProxy) · +13 · ★ 1,836
+- [getumbrel/umbrel](https://github.com/getumbrel/umbrel) · +7 · ★ 12,796
+- [vybenetwork/solana-mcp-vybe](https://github.com/vybenetwork/solana-mcp-vybe) · +5 · ★ 3,821
 
 ---
 
@@ -128,11 +126,11 @@
 
 | 最近 7 期日榜 | 最近 4 期周榜 |
 |---|---|
+| [2027-01-02 · 日榜](archive/2027/01/2027-01-02.md) | — |
 | [2027-01-01 · 日榜](archive/2027/01/2027-01-01.md) | — |
 | [2026-12-31 · 日榜](archive/2026/12/2026-12-31.md) | — |
 | [2026-12-30 · 日榜](archive/2026/12/2026-12-30.md) | — |
 | [2026-12-29 · 日榜](archive/2026/12/2026-12-29.md) | — |
-| — | — |
 | — | — |
 | — | — |
 
